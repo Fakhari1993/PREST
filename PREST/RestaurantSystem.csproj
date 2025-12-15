@@ -1,0 +1,962 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RestaurantSystem</RootNamespace>
+    <AssemblyName>RestaurantSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <TargetFrameworkProfile />
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <PublishUrl>http://localhost/RestaurantSystem/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|Itanium'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Itanium\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>Itanium</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Debug\RestaurantSystem.exe.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisRuleDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|Itanium'">
+    <OutputPath>bin\Itanium\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>Itanium</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Release\RestaurantSystem.exe.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisRuleDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>PROS.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Debug\RestaurantSystem.exe.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisRuleDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Release\RestaurantSystem.exe.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisRuleDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoWin32Manifest>true</NoWin32Manifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DevComponents.DotNetBar2, Version=10.9.0.4, Culture=neutral, PublicKeyToken=7eb7c3a35b91de04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="FarsiLibrary.Resources">
+      <HintPath>D:\Parsina\FarsiLibrary-Binaries-and-Demo\FarsiLibrary.Resources.dll</HintPath>
+    </Reference>
+    <Reference Include="FarsiLibrary.Utils">
+      <HintPath>D:\Parsina\FarsiLibrary-Binaries-and-Demo\FarsiLibrary.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="FarsiLibrary.Win">
+      <HintPath>D:\Parsina\FarsiLibrary-Binaries-and-Demo\FarsiLibrary.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="Ionic.Zip, Version=1.9.1.8, Culture=neutral, PublicKeyToken=edbe51ad942a3f5c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Ionic.Zip.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Data.v4, Version=4.0.32.0, Culture=neutral, PublicKeyToken=21d5517571b185bf" />
+    <Reference Include="Janus.Windows.Common.v4, Version=4.0.32.0, Culture=neutral, PublicKeyToken=21d5517571b185bf" />
+    <Reference Include="Janus.Windows.ExplorerBar.v4, Version=4.0.32.0, Culture=neutral, PublicKeyToken=21d5517571b185bf, processorArchitecture=MSIL" />
+    <Reference Include="Janus.Windows.GridEX.v4, Version=4.0.32.0, Culture=neutral, PublicKeyToken=21d5517571b185bf, processorArchitecture=MSIL" />
+    <Reference Include="Janus.Windows.UI.v4, Version=4.0.32.0, Culture=neutral, PublicKeyToken=21d5517571b185bf, processorArchitecture=MSIL" />
+    <Reference Include="PACNT">
+      <HintPath>..\..\..\PERP-Pack-4-Write\Update File-950510\PACNT.dll</HintPath>
+    </Reference>
+    <Reference Include="PSALE, Version=13.98.9.23, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\PSALE.dll</HintPath>
+    </Reference>
+    <Reference Include="PWHRS, Version=13.98.11.8, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\PWHRS.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Base, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Software\Stimulsoft Reports\Last-Moallemy\Stimulsoft.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Controls, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Software\Stimulsoft Reports\Last-Moallemy\Stimulsoft.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Controls.Win, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Software\Stimulsoft Reports\Last-Moallemy\Stimulsoft.Controls.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Software\Stimulsoft Reports\Last-Moallemy\Stimulsoft.Report.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report.Win, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Software\Stimulsoft Reports\Last-Moallemy\Stimulsoft.Report.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\WINDOWS\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class\CheckCredits.cs" />
+    <Compile Include="Class\Class_ChangeConnectionString.cs" />
+    <Compile Include="Class\Class_Documents.cs" />
+    <Compile Include="Class\DeleteRelatedInfo.cs" />
+    <Compile Include="Class_BasicOperation.cs" />
+    <Compile Include="Class_UserScope.cs" />
+    <Compile Include="DataSet11_RestaurantSystem.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet11_RestaurantSystem.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet1.cs">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form03_Persons.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form03_Persons.designer.cs">
+      <DependentUpon>Form03_Persons.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form05_Unit2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form05_Unit2.designer.cs">
+      <DependentUpon>Form05_Unit2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form01_Backup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form01_Backup.designer.cs">
+      <DependentUpon>Form01_Backup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form12_RstrntMenuInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form12_RstrntMenuInfo.designer.cs">
+      <DependentUpon>Form12_RstrntMenuInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form30_EditOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form30_EditOrder.designer.cs">
+      <DependentUpon>Form30_EditOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form30_EditPayOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form30_EditPayOrder.Designer.cs">
+      <DependentUpon>Form30_EditPayOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form30_showOrdersTypeService.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form30_showOrdersTypeService.Designer.cs">
+      <DependentUpon>Form30_showOrdersTypeService.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form25_CloseCash2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form25_CloseCash2.Designer.cs">
+      <DependentUpon>Form25_CloseCash2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrystalReport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Form07_Inventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form07_Inventory.designer.cs">
+      <DependentUpon>Form07_Inventory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form32_ExportAnalize.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form32_ExportAnalize.Designer.cs">
+      <DependentUpon>Form32_ExportAnalize.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form02_Material.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form02_Material.designer.cs">
+      <DependentUpon>Form02_Material.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form05_Unit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form05_Unit.designer.cs">
+      <DependentUpon>Form05_Unit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form10_SumOfSaleByUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form10_SumOfSaleByUser.Designer.cs">
+      <DependentUpon>Form10_SumOfSaleByUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrystalReport11_OrderFishByPrice.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport11_OrderFishByPrice.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport11_OrderFishNoPrice.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport11_OrderFishNoPrice.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport12_DailyBalance.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport12_DailyBalance.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport12_DailyBalanceTotal.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport12_DailyBalanceTotal.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport13_SumSaleByDate.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport13_SumSaleByDate.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport14_SumSaleByMenu.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport14_SumSaleByMenu.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport15_CloseCash.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport15_CloseCash.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport16_OrderSpecial.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport16_OrderSpecial.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport17_SumSaleByMenuNoPrice.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport17_SumSaleByMenuNoPrice.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Form10_PreviewCloseCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form10_PreviewCloseCash.Designer.cs">
+      <DependentUpon>Form10_PreviewCloseCash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form10_PreviewOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form10_PreviewOrder.Designer.cs">
+      <DependentUpon>Form10_PreviewOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form16_OredringRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form16_OredringRegistration.designer.cs">
+      <DependentUpon>Form16_OredringRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form18_PayOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form18_PayOrder.Designer.cs">
+      <DependentUpon>Form18_PayOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form21_Message.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form21_Message.Designer.cs">
+      <DependentUpon>Form21_Message.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet12_RestaurantReports.cs">
+      <DependentUpon>DataSet12_RestaurantReports.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Form01_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form01_Login.designer.cs">
+      <DependentUpon>Form01_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form10_SumOfSaleByMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form10_SumOfSaleByMenu.Designer.cs">
+      <DependentUpon>Form10_SumOfSaleByMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet12_RestaurantReports.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet12_RestaurantReports.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form06_ChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form06_ChangePassword.Designer.cs">
+      <DependentUpon>Form06_ChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form10_SumOfSaleByDate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form10_SumOfSaleByDate.Designer.cs">
+      <DependentUpon>Form10_SumOfSaleByDate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form11_Configuration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form11_Configuration.Designer.cs">
+      <DependentUpon>Form11_Configuration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form12_BomInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form12_BomInfo.Designer.cs">
+      <DependentUpon>Form12_BomInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form13_RstrntSeatInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form13_RstrntSeatInfo.Designer.cs">
+      <DependentUpon>Form13_RstrntSeatInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form11_RestaurantMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form11_RestaurantMainForm.Designer.cs">
+      <DependentUpon>Form11_RestaurantMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form14_ServicingType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form14_ServicingType.Designer.cs">
+      <DependentUpon>Form14_ServicingType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form15_ConcumerGoods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form15_ConcumerGoods.Designer.cs">
+      <DependentUpon>Form15_ConcumerGoods.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form15_RefreshFactors.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form15_RefreshFactors.Designer.cs">
+      <DependentUpon>Form15_RefreshFactors.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form17_SelectChangeSeat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form17_SelectChangeSeat.Designer.cs">
+      <DependentUpon>Form17_SelectChangeSeat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form18_SettleOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form18_SettleOrder.Designer.cs">
+      <DependentUpon>Form18_SettleOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form19_PaymentCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form19_PaymentCash.Designer.cs">
+      <DependentUpon>Form19_PaymentCash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form19_PrintOrderFish.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form19_PrintOrderFish.Designer.cs">
+      <DependentUpon>Form19_PrintOrderFish.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form20_CashDailyBalance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form20_CashDailyBalance.Designer.cs">
+      <DependentUpon>Form20_CashDailyBalance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form22_PublicSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form22_PublicSetting.Designer.cs">
+      <DependentUpon>Form22_PublicSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form23_UserList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form23_UserList.Designer.cs">
+      <DependentUpon>Form23_UserList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form24_SettingTransactions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form24_SettingTransactions.Designer.cs">
+      <DependentUpon>Form24_SettingTransactions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form25_CloseCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form25_CloseCash.Designer.cs">
+      <DependentUpon>Form25_CloseCash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form27_Tax.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form27_Tax.Designer.cs">
+      <DependentUpon>Form27_Tax.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form28_ShowCloseCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form28_ShowCloseCash.Designer.cs">
+      <DependentUpon>Form28_ShowCloseCash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form29_PersonalDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form29_PersonalDialog.Designer.cs">
+      <DependentUpon>Form29_PersonalDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form29_PersonalList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form29_PersonalList.Designer.cs">
+      <DependentUpon>Form29_PersonalList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form30_showOrders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form30_showOrders.Designer.cs">
+      <DependentUpon>Form30_showOrders.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form31_ExportDoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form33_Marjoie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form33_Marjoie.Designer.cs">
+      <DependentUpon>Form33_Marjoie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_009_ExportDocInformation.designer.cs">
+      <DependentUpon>Form31_ExportDoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_PrintFactor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_PrintFactor.Designer.cs">
+      <DependentUpon>Frm_PrintFactor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Report_Customer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Report_Customer.Designer.cs">
+      <DependentUpon>Frm_Report_Customer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Settings.cs" />
+    <EmbeddedResource Include="Form03_Persons.resx">
+      <DependentUpon>Form03_Persons.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form05_Unit2.resx">
+      <DependentUpon>Form05_Unit2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form01_Backup.resx">
+      <DependentUpon>Form01_Backup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form12_RstrntMenuInfo.resx">
+      <DependentUpon>Form12_RstrntMenuInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form30_EditOrder.resx">
+      <DependentUpon>Form30_EditOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form30_EditPayOrder.resx">
+      <DependentUpon>Form30_EditPayOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form30_showOrdersTypeService.resx">
+      <DependentUpon>Form30_showOrdersTypeService.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form25_CloseCash2.resx">
+      <DependentUpon>Form25_CloseCash2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form07_Inventory.resx">
+      <DependentUpon>Form07_Inventory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form32_ExportAnalize.resx">
+      <DependentUpon>Form32_ExportAnalize.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form02_Material.resx">
+      <DependentUpon>Form02_Material.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form05_Unit.resx">
+      <DependentUpon>Form05_Unit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form10_SumOfSaleByUser.resx">
+      <DependentUpon>Form10_SumOfSaleByUser.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport11_OrderFishByPrice.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport11_OrderFishByPrice.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport11_OrderFishNoPrice.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport11_OrderFishNoPrice.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport12_DailyBalance.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport12_DailyBalance.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport12_DailyBalanceTotal.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport12_DailyBalanceTotal.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport13_SumSaleByDate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport13_SumSaleByDate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport14_SumSaleByMenu.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport14_SumSaleByMenu.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport15_CloseCash.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport15_CloseCash.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport16_OrderSpecial.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport16_OrderSpecial.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport17_SumSaleByMenuNoPrice.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport17_SumSaleByMenuNoPrice.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form10_PreviewCloseCash.resx">
+      <DependentUpon>Form10_PreviewCloseCash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form10_PreviewOrder.resx">
+      <DependentUpon>Form10_PreviewOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form16_OredringRegistration.resx">
+      <DependentUpon>Form16_OredringRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form18_PayOrder.resx">
+      <DependentUpon>Form18_PayOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form21_Message.resx">
+      <DependentUpon>Form21_Message.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form01_Login.resx">
+      <DependentUpon>Form01_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form10_SumOfSaleByMenu.resx">
+      <DependentUpon>Form10_SumOfSaleByMenu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form06_ChangePassword.resx">
+      <DependentUpon>Form06_ChangePassword.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form10_SumOfSaleByDate.resx">
+      <DependentUpon>Form10_SumOfSaleByDate.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form11_Configuration.resx">
+      <DependentUpon>Form11_Configuration.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form12_BomInfo.resx">
+      <DependentUpon>Form12_BomInfo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form13_RstrntSeatInfo.resx">
+      <DependentUpon>Form13_RstrntSeatInfo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form11_RestaurantMainForm.resx">
+      <DependentUpon>Form11_RestaurantMainForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form14_ServicingType.resx">
+      <DependentUpon>Form14_ServicingType.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form15_ConcumerGoods.resx">
+      <DependentUpon>Form15_ConcumerGoods.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form15_RefreshFactors.resx">
+      <DependentUpon>Form15_RefreshFactors.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form17_SelectChangeSeat.resx">
+      <DependentUpon>Form17_SelectChangeSeat.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form18_SettleOrder.resx">
+      <DependentUpon>Form18_SettleOrder.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form19_PaymentCash.resx">
+      <DependentUpon>Form19_PaymentCash.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form19_PrintOrderFish.resx">
+      <DependentUpon>Form19_PrintOrderFish.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form20_CashDailyBalance.resx">
+      <DependentUpon>Form20_CashDailyBalance.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form22_PublicSetting.resx">
+      <DependentUpon>Form22_PublicSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form23_UserList.resx">
+      <DependentUpon>Form23_UserList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form24_SettingTransactions.resx">
+      <DependentUpon>Form24_SettingTransactions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form25_CloseCash.resx">
+      <DependentUpon>Form25_CloseCash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form27_Tax.resx">
+      <DependentUpon>Form27_Tax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form28_ShowCloseCash.resx">
+      <DependentUpon>Form28_ShowCloseCash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form29_PersonalDialog.resx">
+      <DependentUpon>Form29_PersonalDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form29_PersonalList.resx">
+      <DependentUpon>Form29_PersonalList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form30_showOrders.resx">
+      <DependentUpon>Form30_showOrders.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form31_ExportDoc.resx">
+      <DependentUpon>Form31_ExportDoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form33_Marjoie.resx">
+      <DependentUpon>Form33_Marjoie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_PrintFactor.resx">
+      <DependentUpon>Frm_PrintFactor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Report_Customer.resx">
+      <DependentUpon>Frm_Report_Customer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="DataSet11_RestaurantSystem.xsc">
+      <DependentUpon>DataSet11_RestaurantSystem.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet11_RestaurantSystem.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet11_RestaurantSystem.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet11_RestaurantSystem.xss">
+      <DependentUpon>DataSet11_RestaurantSystem.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet12_RestaurantReports.xsc">
+      <DependentUpon>DataSet12_RestaurantReports.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet12_RestaurantReports.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet12_RestaurantReports.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet12_RestaurantReports.xss">
+      <DependentUpon>DataSet12_RestaurantReports.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsc">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet21.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet2.xss">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet3.xsc">
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet3.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet3.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet3.xss">
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet4.xsc">
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet4.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet4.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet4.xss">
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet5.xsc">
+      <DependentUpon>DataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet5.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet5.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet5.xss">
+      <DependentUpon>DataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Android-Login-Page.png" />
+    <Content Include="PROS.ico" />
+    <Content Include="Resources\error.png" />
+    <None Include="Resources\me_bg.png" />
+    <Content Include="Resources\ok.png" />
+    <None Include="Resources\printer%282%29.ico" />
+    <Content Include="XMLFile02_PrinterInfo.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

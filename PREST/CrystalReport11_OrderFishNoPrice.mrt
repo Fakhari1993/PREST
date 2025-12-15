@@ -1,0 +1,617 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="1">
+      <DataSet11_RestaurantSystem Ref="2" type="Stimulsoft.Report.Dictionary.StiXmlDatabase" isKey="true">
+        <Alias>DataSet11_RestaurantSystem</Alias>
+        <Name>DataSet11_RestaurantSystem</Name>
+        <PathData />
+        <PathSchema />
+      </DataSet11_RestaurantSystem>
+    </Databases>
+    <DataSources isList="true" count="1">
+      <View120_AllOrderInfo Ref="3" type="DataTableSource" isKey="true">
+        <Alias>View120_AllOrderInfo</Alias>
+        <Columns isList="true" count="45">
+          <value>IdTitle,System.Int32</value>
+          <value>OrderDate,System.String</value>
+          <value>OrderDateTime,System.String</value>
+          <value>OrderNo,System.Int32</value>
+          <value>SaleTypeCode,System.Int32</value>
+          <value>ShakhsCode,System.Int32</value>
+          <value>SumPriceOrder,System.Double</value>
+          <value>Discount1,System.Int32</value>
+          <value>Discount2,System.Int32</value>
+          <value>OrderDes,System.String</value>
+          <value>ServiceSum,System.Int32</value>
+          <value>DiscountDes,System.String</value>
+          <value>NetSumPrice,System.Double</value>
+          <value>NetSumText,System.String</value>
+          <value>OrderTax,System.Int32</value>
+          <value>DepartmentCode,System.Int32</value>
+          <value>LastUser,System.String</value>
+          <value>SeatTypeCode,System.Int32</value>
+          <value>SeatId,System.Int32</value>
+          <value>SeatName,System.String</value>
+          <value>SanadAutoNo,System.Int32</value>
+          <value>LastTimeDoing,System.String</value>
+          <value>ServicingCode,System.Int32</value>
+          <value>MenuGroupCode,System.Int32</value>
+          <value>ItemCode,System.Int32</value>
+          <value>ItemName,System.String</value>
+          <value>ItemUnit,System.String</value>
+          <value>ItemPrice,System.Int32</value>
+          <value>ItemQty,System.Int32</value>
+          <value>TotalItemPrice,System.Double</value>
+          <value>CorpName,System.String</value>
+          <value>CorpCode,System.Double</value>
+          <value>CorpAdd,System.String</value>
+          <value>CorpTel,System.String</value>
+          <value>CorpFax,System.String</value>
+          <value>EditPrint,System.Boolean</value>
+          <value>MainPrint,System.Boolean</value>
+          <value>ServiceCount,System.Int32</value>
+          <value>CountEdit,System.Int32</value>
+          <value>TypeEdit,System.Int32</value>
+          <value>Id,System.Double</value>
+          <value>LastCount,System.Int32</value>
+          <value>CorpLogo,System.Object</value>
+          <value>SeatType,System.String</value>
+          <value>MenuGroupName,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Name>View120_AllOrderInfo</Name>
+        <NameInSource>DataSet11_RestaurantSystem.View120_AllOrderInfo</NameInSource>
+      </View120_AllOrderInfo>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Variables isList="true" count="4">
+      <value>Formula_x0020_Fields,_Edit,_Edit,System.String,if_x0028_View120_AllOrderInfo.MainPrint_x0029__x0020_then_x0020__x0027_اصلاحی_x0027_,True,True</value>
+      <value>Formula_x0020_Fields,_Count,_Count,System.Double,View120_AllOrderInfo.ItemQty-View120_AllOrderInfo.CountEdit,True,True</value>
+      <value>Formula_x0020_Fields,_Symbol,_Symbol,System.String,if_x0028_View120_AllOrderInfo.TypeEdit_x003D_1_x0020_AND_x0020_View120_AllOrderInfo.LastCount_x003D_0_x0029__x0020_then_x0020_chr_x0028_202_x0029_,True,True</value>
+      <value>Formula_x0020_Fields,_Symbol2,_Symbol2,System.String,if_x0028_View120_AllOrderInfo.TypeEdit_x003D_1_x0020_AND_x0020_View120_AllOrderInfo.LastCount_x003D_0_x0029__x0020__x0020_then_x0020__x0027__x0027_else_x0020_if_x0028_View120_AllOrderInfo.LastCount_x003E_View120_AllOrderInfo.ItemQty_x0020_AND_x0020_View120_AllOrderInfo.TypeEdit_x003E_0_x0029__x0020_then_x0020_chr_x0028_228_x0029_else_x0020_if_x0028_View120_AllOrderInfo.LastCount_x003C_View120_AllOrderInfo.ItemQty_x0020_AND_x0020_View120_AllOrderInfo.TypeEdit_x003E_0_x0029__x0020_then_x0020_chr_x0028_227_x0029_,True,True</value>
+    </Variables>
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="4" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="9">
+        <Section1 Ref="5" type="ReportTitleBand" isKey="true">
+          <Brush>HatchBrush,BackwardDiagonal,DarkGray,White</Brush>
+          <ClientRectangle>0,0.4,21.59,0</ClientRectangle>
+          <Components isList="true" count="1">
+            <StartPointPrimitive2 Ref="6" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+              <ClientRectangle>0.08,0,0,0</ClientRectangle>
+              <Name>StartPointPrimitive2</Name>
+              <Page isRef="4" />
+              <Parent isRef="5" />
+              <ReferenceToGuid>954bcfb30c8f4ac1bc4ff7cd74459e1f</ReferenceToGuid>
+            </StartPointPrimitive2>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>Section1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </Section1>
+        <Section5 Ref="7" type="PageFooterBand" isKey="true">
+          <Brush>White</Brush>
+          <ClientRectangle>0,26.47,21.59,0.19</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <Name>Section5</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </Section5>
+        <Section2 Ref="8" type="PageHeaderBand" isKey="true">
+          <Brush>White</Brush>
+          <ClientRectangle>0,1.2,21.59,5.1</ClientRectangle>
+          <Components isList="true" count="17">
+            <Text13 Ref="9" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>1.95,1.04,1.05,0.61</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text13</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>شماره :</Text>
+              <TextBrush>Black</TextBrush>
+            </Text13>
+            <Text15 Ref="10" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>5.79,1.07,1.07,0.61</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text15</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>تاريخ :</Text>
+              <TextBrush>Black</TextBrush>
+            </Text15>
+            <Text16 Ref="11" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>5.6,4.37,1.28,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>مشتری :</Text>
+              <TextBrush>Black</TextBrush>
+            </Text16>
+            <CorpName1 Ref="12" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>0.05,0.18,7.01,0.69</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Sahar,12,Bold| Italic</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>CorpName1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.CorpName}</Text>
+              <TextBrush>Black</TextBrush>
+            </CorpName1>
+            <OrderDate1 Ref="13" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>3.37,1.09,2.3,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Yekan,11</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>OrderDate1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.OrderDate}</Text>
+              <TextBrush>Black</TextBrush>
+            </OrderDate1>
+            <OrderDateTime1 Ref="14" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>0.43,4.37,3.01,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,9,Bold| Italic</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>OrderDateTime1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.OrderDateTime}</Text>
+              <TextBrush>Black</TextBrush>
+            </OrderDateTime1>
+            <OrderDes1 Ref="15" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>0.21,3.69,6.61,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>OrderDes1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.OrderDes}</Text>
+              <TextBrush>Black</TextBrush>
+            </OrderDes1>
+            <IdTitle1 Ref="16" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>0.24,1.07,1.55,0.61</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Yekan,11</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>IdTitle1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.IdTitle}</Text>
+              <TextBrush>Black</TextBrush>
+            </IdTitle1>
+            <ShakhsCode1 Ref="17" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>3.73,4.38,1.71,0.61</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Yekan,11</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>ShakhsCode1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.ShakhsCode}</Text>
+              <TextBrush>Black</TextBrush>
+            </ShakhsCode1>
+            <SeatName1 Ref="18" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>3.04,2.18,2.08,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Yekan,11</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>SeatName1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.SeatName}</Text>
+              <TextBrush>Black</TextBrush>
+            </SeatName1>
+            <Edit1 Ref="19" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>0,2.89,7.01,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,14,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Edit1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{_Edit}</Text>
+              <TextBrush>Black</TextBrush>
+            </Edit1>
+            <ServiceCount1 Ref="20" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>0.32,2.18,1.15,0.61</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Yekan,11,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>ServiceCount1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.ServiceCount}</Text>
+              <TextBrush>Black</TextBrush>
+            </ServiceCount1>
+            <Text4 Ref="21" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>1.65,2.16,1.12,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text4</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>سرویس :</Text>
+              <TextBrush>Black</TextBrush>
+            </Text4>
+            <Text3 Ref="22" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>5.2,2.21,0.21,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Yekan,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>:</Text>
+              <TextBrush>Black</TextBrush>
+            </Text3>
+            <SeatType1 Ref="23" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>5.44,2.18,1.41,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>SeatType1</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Text>{View120_AllOrderInfo.SeatType}</Text>
+              <TextBrush>Black</TextBrush>
+            </SeatType1>
+            <EndPointPrimitive3 Ref="24" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+              <ClientRectangle>6.98,5.1,0,0</ClientRectangle>
+              <Name>EndPointPrimitive3</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <ReferenceToGuid>954bcfb30c8f4ac1bc4ff7cd74459e1f</ReferenceToGuid>
+            </EndPointPrimitive3>
+            <Line3 Ref="25" type="HorizontalLinePrimitive" isKey="true">
+              <ClientRectangle>0.14,0.85,6.81,0.0254</ClientRectangle>
+              <Color>Black</Color>
+              <EndCap Ref="26" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </EndCap>
+              <Name>Line3</Name>
+              <Page isRef="4" />
+              <Parent isRef="8" />
+              <Size>1.5</Size>
+              <StartCap Ref="27" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </StartCap>
+            </Line3>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>Section2</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </Section2>
+        <GroupHeaderSection1 Ref="28" type="GroupHeaderBand" isKey="true">
+          <Brush>White</Brush>
+          <ClientRectangle>0,7.1,21.59,0.77</ClientRectangle>
+          <Components isList="true" count="5">
+            <Text1 Ref="29" type="Text" isKey="true">
+              <Brush>[255:255:255]</Brush>
+              <ClientRectangle>0.21,0.09,1.15,0.61</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="4" />
+              <Parent isRef="28" />
+              <Text>ت فعلی</Text>
+              <TextBrush>Black</TextBrush>
+            </Text1>
+            <Text19 Ref="30" type="Text" isKey="true">
+              <Brush>[255:255:255]</Brush>
+              <ClientRectangle>1.84,0.11,1.15,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text19</Name>
+              <Page isRef="4" />
+              <Parent isRef="28" />
+              <Text>ت قبلی</Text>
+              <TextBrush>Black</TextBrush>
+            </Text19>
+            <MenuGroupName1 Ref="31" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>3.22,0.11,3.54,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>MenuGroupName1</Name>
+              <Page isRef="4" />
+              <Parent isRef="28" />
+              <Text>{View120_AllOrderInfo.MenuGroupName}</Text>
+              <TextBrush>Black</TextBrush>
+            </MenuGroupName1>
+            <Line4 Ref="32" type="HorizontalLinePrimitive" isKey="true">
+              <ClientRectangle>0.1,0.03,6.9,0.0254</ClientRectangle>
+              <Color>Black</Color>
+              <EndCap Ref="33" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </EndCap>
+              <Name>Line4</Name>
+              <Page isRef="4" />
+              <Parent isRef="28" />
+              <Size>1.5</Size>
+              <StartCap Ref="34" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </StartCap>
+            </Line4>
+            <Line1 Ref="35" type="HorizontalLinePrimitive" isKey="true">
+              <ClientRectangle>0.05,0.72,6.9,0.0254</ClientRectangle>
+              <Color>Black</Color>
+              <EndCap Ref="36" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </EndCap>
+              <Name>Line1</Name>
+              <Page isRef="4" />
+              <Parent isRef="28" />
+              <Size>1.5</Size>
+              <StartCap Ref="37" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </StartCap>
+            </Line1>
+          </Components>
+          <Condition>{View120_AllOrderInfo.MenuGroupCode}</Condition>
+          <Conditions isList="true" count="0" />
+          <Name>GroupHeaderSection1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </GroupHeaderSection1>
+        <Section3 Ref="38" type="DataBand" isKey="true">
+          <Brush>White</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,8.67,21.59,0.8</ClientRectangle>
+          <Components isList="true" count="5">
+            <ItemQty1 Ref="39" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>0.1,0.03,1.02,0.77</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Yekan,14</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>ItemQty1</Name>
+              <Page isRef="4" />
+              <Parent isRef="38" />
+              <Text>{View120_AllOrderInfo.ItemQty}</Text>
+              <TextBrush>Black</TextBrush>
+            </ItemQty1>
+            <ItemName1 Ref="40" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>3.25,0.03,3.62,0.69</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,14,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>ItemName1</Name>
+              <Page isRef="4" />
+              <Parent isRef="38" />
+              <Text>{View120_AllOrderInfo.ItemName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>HotkeyPrefix=None, LineLimit=False, RightToLeft=False, Trimming=None, WordWrap=True, Angle=0, FirstTabOffset=40, DistanceBetweenTabs=20,</TextOptions>
+            </ItemName1>
+            <Symbol1 Ref="41" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>1.27,0.35,0.71,0.41</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Wingdings 2,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Symbol1</Name>
+              <Page isRef="4" />
+              <Parent isRef="38" />
+              <Text>{_Symbol}</Text>
+              <TextBrush>Black</TextBrush>
+            </Symbol1>
+            <Symbol21 Ref="42" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>1.31,0.27,0.69,0.42</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Wingdings 3,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Symbol21</Name>
+              <Page isRef="4" />
+              <Parent isRef="38" />
+              <Text>{_Symbol2}</Text>
+              <TextBrush>Black</TextBrush>
+            </Symbol21>
+            <LastCount1 Ref="43" type="Text" isKey="true">
+              <Brush>[0:255:255:255]</Brush>
+              <ClientRectangle>2.08,0.08,0.97,0.64</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Yekan,14</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>LastCount1</Name>
+              <Page isRef="4" />
+              <Parent isRef="38" />
+              <Text>{View120_AllOrderInfo.LastCount}</Text>
+              <TextBrush>Black</TextBrush>
+            </LastCount1>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>View120_AllOrderInfo</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>Section3</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <Sort isList="true" count="2">
+            <value>ASC</value>
+            <value>MenuGroupCode</value>
+          </Sort>
+        </Section3>
+        <DetailSection2 Ref="44" type="DataBand" isKey="true">
+          <Brush>White</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,10.27,21.59,0.03</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <DataSourceName>View120_AllOrderInfo</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>DetailSection2</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <Sort isList="true" count="2">
+            <value>ASC</value>
+            <value>MenuGroupCode</value>
+          </Sort>
+        </DetailSection2>
+        <GroupFooterSection1 Ref="45" type="GroupFooterBand" isKey="true">
+          <Brush>White</Brush>
+          <ClientRectangle>0,11.1,21.59,0.43</ClientRectangle>
+          <Components isList="true" count="1">
+            <Line2 Ref="46" type="HorizontalLinePrimitive" isKey="true">
+              <ClientRectangle>0,0.32,8.1,0.0254</ClientRectangle>
+              <Color>Black</Color>
+              <EndCap Ref="47" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </EndCap>
+              <Name>Line2</Name>
+              <Page isRef="4" />
+              <Parent isRef="45" />
+              <Size>0</Size>
+              <StartCap Ref="48" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </StartCap>
+              <Style>Dot</Style>
+            </Line2>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>GroupFooterSection1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </GroupFooterSection1>
+        <Section4 Ref="49" type="FooterBand" isKey="true">
+          <Brush>HatchBrush,BackwardDiagonal,DarkGray,White</Brush>
+          <ClientRectangle>0,12.33,21.59,0.04</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <Name>Section4</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </Section4>
+        <Box1 Ref="50" type="RectanglePrimitive" isKey="true">
+          <ClientRectangle>0.08,0,6.9,5.1</ClientRectangle>
+          <Color>Black</Color>
+          <Guid>954bcfb30c8f4ac1bc4ff7cd74459e1f</Guid>
+          <Name>Box1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <Size>1.5</Size>
+        </Box1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>db41149b868343af9a7fe2260950feaa</Guid>
+      <LargeHeight>True</LargeHeight>
+      <Margins>0,0,0.64,0.64</Margins>
+      <Name>Page1</Name>
+      <PageHeight>27.94</PageHeight>
+      <PageWidth>21.59</PageWidth>
+      <PaperSize>Letter</PaperSize>
+      <Report isRef="0" />
+      <TitleBeforeHeader>True</TitleBeforeHeader>
+      <Watermark Ref="51" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page1>
+  </Pages>
+  <PrinterSettings Ref="52" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAuthor isNull="true" />
+  <ReportChanged>8/15/2016 12:27:27 PM</ReportChanged>
+  <ReportCreated>8/15/2016 12:27:27 PM</ReportCreated>
+  <ReportDescription isNull="true" />
+  <ReportFile />
+  <ReportGuid>bfa7820ffbd04bb485ee87422adba37e</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2013.1.1505</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+        #endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

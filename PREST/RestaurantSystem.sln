@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestaurantSystem", "RestaurantSystem.csproj", "{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}"
+EndProject
+Global
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 3
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://parsina-tfs:8080/tfs/parsina
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = RestaurantSystem.csproj
+		SccLocalPath1 = .
+		SccProjectUniqueName2 = SetupPROS\\SetupPROS.vdproj
+		SccProjectName2 = SetupPROS
+		SccLocalPath2 = SetupPROS
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Itanium = Debug|Itanium
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Itanium = Release|Itanium
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Debug|Itanium.ActiveCfg = Debug|Itanium
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Debug|Itanium.Build.0 = Debug|Itanium
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Debug|x86.Build.0 = Debug|Any CPU
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Release|Itanium.ActiveCfg = Release|Itanium
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Release|Itanium.Build.0 = Release|Itanium
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Release|x86.ActiveCfg = Release|x86
+		{9FA5211D-3E7B-4D55-BFE4-41B5BDA2B88A}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,1242 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet12_RestaurantReports" targetNamespace="http://tempuri.org/DataSet12_RestaurantReports.xsd" xmlns:mstns="http://tempuri.org/DataSet12_RestaurantReports.xsd" xmlns="http://tempuri.org/DataSet12_RestaurantReports.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="FunComplexDBConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="FunComplexDBConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.RestaurantSystem.Properties.Settings.GlobalReference.Default.FunComplexDBConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View230_AllSanadGroupedTableAdapter" GeneratorDataComponentClassName="View230_AllSanadGroupedTableAdapter" Name="View230_AllSanadGrouped" UserDataComponentName="View230_AllSanadGroupedTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.View230_AllSanadGrouped" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     SanadDate, GroupCode, GroupName, KolCode, KolName, MoeinCode, MoeinName, TafsiliCode, TafsiliName, ShakhsCode, ShakhsName, 
+                      DepartmentCode, UserName, SUM(Expr1) AS Expr1, SUM(Expr2) AS Expr2
+FROM         View230_AllSanadGrouped
+GROUP BY SanadDate, GroupCode, GroupName, KolCode, KolName, MoeinCode, MoeinName, TafsiliCode, TafsiliName, ShakhsCode, ShakhsName, 
+                      DepartmentCode, UserName</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="SanadDate" DataSetColumn="SanadDate" />
+              <Mapping SourceColumn="GroupCode" DataSetColumn="GroupCode" />
+              <Mapping SourceColumn="GroupName" DataSetColumn="GroupName" />
+              <Mapping SourceColumn="KolCode" DataSetColumn="KolCode" />
+              <Mapping SourceColumn="KolName" DataSetColumn="KolName" />
+              <Mapping SourceColumn="MoeinCode" DataSetColumn="MoeinCode" />
+              <Mapping SourceColumn="MoeinName" DataSetColumn="MoeinName" />
+              <Mapping SourceColumn="TafsiliCode" DataSetColumn="TafsiliCode" />
+              <Mapping SourceColumn="TafsiliName" DataSetColumn="TafsiliName" />
+              <Mapping SourceColumn="ShakhsCode" DataSetColumn="ShakhsCode" />
+              <Mapping SourceColumn="ShakhsName" DataSetColumn="ShakhsName" />
+              <Mapping SourceColumn="DepartmentCode" DataSetColumn="DepartmentCode" />
+              <Mapping SourceColumn="UserName" DataSetColumn="UserName" />
+              <Mapping SourceColumn="Expr1" DataSetColumn="Expr1" />
+              <Mapping SourceColumn="Expr2" DataSetColumn="Expr2" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB4test.dbo.View230_AllSanadGrouped" DbObjectType="View" FillMethodModifier="Public" FillMethodName="FillByDeprtmntDate" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByDeprtmntDate" GeneratorSourceName="FillByDeprtmntDate" GetMethodModifier="Public" GetMethodName="GetDataByDeprtmntDate" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByDeprtmntDate" UserSourceName="FillByDeprtmntDate">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        DepartmentCode, UserName, GroupCode, GroupName, KolCode, KolName, MoeinCode, MoeinName, TafsiliCode, TafsiliName, ShakhsCode, ShakhsName, 
+                         SUM(Expr1) AS Expr1, SUM(Expr2) AS Expr2, SanadDate
+FROM            View230_AllSanadGrouped
+GROUP BY GroupCode, GroupName, KolCode, KolName, MoeinCode, MoeinName, TafsiliCode, TafsiliName, ShakhsCode, ShakhsName, DepartmentCode, UserName, 
+                         SanadDate
+HAVING        (DepartmentCode = @Param2) AND (SanadDate &gt;= @FromDate) AND (SanadDate &lt;= @Todate)
+ORDER BY UserName</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param2" ColumnName="DepartmentCode" DataSourceName="FunComplexDB4test.dbo.View230_AllSanadGrouped" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param2" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="FromDate" ColumnName="SanadDate" DataSourceName="FunComplexDB4test.dbo.View230_AllSanadGrouped" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@FromDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="SanadDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Todate" ColumnName="SanadDate" DataSourceName="FunComplexDB4test.dbo.View230_AllSanadGrouped" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Todate" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="SanadDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View130_SumSaleByDateTableAdapter" GeneratorDataComponentClassName="View130_SumSaleByDateTableAdapter" Name="View130_SumSaleByDate" UserDataComponentName="View130_SumSaleByDateTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PREST.dbo.View130_SumSaleByDate" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        DepartmentCode, LastUser, OrderDate, SumPrice, SumDiscount, SumService, SumNet, SumTax, Archive
+FROM            View130_SumSaleByDate</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="DepartmentCode" DataSetColumn="DepartmentCode" />
+              <Mapping SourceColumn="LastUser" DataSetColumn="LastUser" />
+              <Mapping SourceColumn="OrderDate" DataSetColumn="OrderDate" />
+              <Mapping SourceColumn="SumPrice" DataSetColumn="SumPrice" />
+              <Mapping SourceColumn="SumDiscount" DataSetColumn="SumDiscount" />
+              <Mapping SourceColumn="SumService" DataSetColumn="SumService" />
+              <Mapping SourceColumn="SumNet" DataSetColumn="SumNet" />
+              <Mapping SourceColumn="SumTax" DataSetColumn="SumTax" />
+              <Mapping SourceColumn="Archive" DataSetColumn="Archive" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.View130_SumSaleByDate" DbObjectType="View" FillMethodModifier="Public" FillMethodName="FillByDptDate" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByDptDate" GeneratorSourceName="FillByDptDate" GetMethodModifier="Public" GetMethodName="GetDataByDptDate" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByDptDate" UserSourceName="FillByDptDate">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     DepartmentCode, OrderDate, SumPrice, SumDiscount, SumService, SumNet, SumTax
+FROM         View130_SumSaleByDate
+WHERE     (DepartmentCode = @Param1) AND (OrderDate BETWEEN @Param2 AND @Param3)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param1" ColumnName="DepartmentCode" DataSourceName="FunComplexDB.dbo.View130_SumSaleByDate" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param2" ColumnName="OrderDate" DataSourceName="FunComplexDB.dbo.View130_SumSaleByDate" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param2" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param3" ColumnName="OrderDate" DataSourceName="FunComplexDB.dbo.View130_SumSaleByDate" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param3" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PREST.dbo.View130_SumSaleByDate" DbObjectType="View" FillMethodModifier="Public" FillMethodName="FillByLimited" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy" GeneratorSourceName="FillByLimited" GetMethodModifier="Public" GetMethodName="GetDataBy" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillByLimited">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT Archive, DepartmentCode, LastUser, OrderDate, SumDiscount, SumNet, SumPrice, SumService, SumTax FROM View130_SumSaleByDate WHERE (DepartmentCode = @Param1) AND (OrderDate BETWEEN @Param2 AND @Param3) AND (Archive = 1)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param1" ColumnName="DepartmentCode" DataSourceName="PREST.dbo.View130_SumSaleByDate" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param2" ColumnName="OrderDate" DataSourceName="PREST.dbo.View130_SumSaleByDate" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Param2" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param3" ColumnName="OrderDate" DataSourceName="PREST.dbo.View130_SumSaleByDate" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Param3" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View140_SumSaleByMenuTableAdapter" GeneratorDataComponentClassName="View140_SumSaleByMenuTableAdapter" Name="View140_SumSaleByMenu" UserDataComponentName="View140_SumSaleByMenuTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PREST.dbo.View140_SumSaleByMenu" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        DepartmentCode, OrderDate, ItemCode, SumQty, SumPrice, ItemName, MenuGroupCode,Archive
+FROM            View140_SumSaleByMenu
+WHERE        (SumQty &gt; 0)</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="DepartmentCode" DataSetColumn="DepartmentCode" />
+              <Mapping SourceColumn="OrderDate" DataSetColumn="OrderDate" />
+              <Mapping SourceColumn="ItemCode" DataSetColumn="ItemCode" />
+              <Mapping SourceColumn="SumQty" DataSetColumn="SumQty" />
+              <Mapping SourceColumn="SumPrice" DataSetColumn="SumPrice" />
+              <Mapping SourceColumn="ItemName" DataSetColumn="ItemName" />
+              <Mapping SourceColumn="MenuGroupCode" DataSetColumn="MenuGroupCode" />
+              <Mapping SourceColumn="Archive" DataSetColumn="Archive" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.View140_SumSaleByMenu" DbObjectType="View" FillMethodModifier="Public" FillMethodName="FillByDptDate" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByDptDate" GeneratorSourceName="FillByDptDate" GetMethodModifier="Public" GetMethodName="GetDataByDptDate" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByDptDate" UserSourceName="FillByDptDate">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     DepartmentCode, OrderDate, ItemCode, SumQty, SumPrice, ItemName, MenuGroupCode
+FROM         View140_SumSaleByMenu
+WHERE     (DepartmentCode = @Param1) AND (OrderDate BETWEEN @Param2 AND @Param3)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param1" ColumnName="DepartmentCode" DataSourceName="FunComplexDB.dbo.View140_SumSaleByMenu" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param2" ColumnName="OrderDate" DataSourceName="FunComplexDB.dbo.View140_SumSaleByMenu" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param2" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param3" ColumnName="OrderDate" DataSourceName="FunComplexDB.dbo.View140_SumSaleByMenu" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param3" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PREST.dbo.View140_SumSaleByMenu" DbObjectType="View" FillMethodModifier="Public" FillMethodName="FillByLimited" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy" GeneratorSourceName="FillByLimited" GetMethodModifier="Public" GetMethodName="GetDataBy" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillByLimited">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     DepartmentCode, OrderDate, ItemCode, SumQty, SumPrice, ItemName, MenuGroupCode
+FROM         View140_SumSaleByMenu
+WHERE     (DepartmentCode = @Param1) AND (OrderDate BETWEEN @Param2 AND @Param3) and Archive=1</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param1" ColumnName="DepartmentCode" DataSourceName="PREST.dbo.View140_SumSaleByMenu" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param2" ColumnName="OrderDate" DataSourceName="PREST.dbo.View140_SumSaleByMenu" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param2" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param3" ColumnName="OrderDate" DataSourceName="PREST.dbo.View140_SumSaleByMenu" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param3" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View230_DailyBalanceTotalTableAdapter" GeneratorDataComponentClassName="View230_DailyBalanceTotalTableAdapter" Name="View230_DailyBalanceTotal" UserDataComponentName="View230_DailyBalanceTotalTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.View230_DailyBalanceTotal" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT SanadDate, DepartmentCode, KolCode, KolName, MoeinCode, MoeinName, TafsiliCode, TafsiliName, ShakhsCode, ShakhsName, Expr1, Expr2 FROM dbo.View230_DailyBalanceTotal</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="SanadDate" DataSetColumn="SanadDate" />
+              <Mapping SourceColumn="DepartmentCode" DataSetColumn="DepartmentCode" />
+              <Mapping SourceColumn="KolCode" DataSetColumn="KolCode" />
+              <Mapping SourceColumn="KolName" DataSetColumn="KolName" />
+              <Mapping SourceColumn="MoeinCode" DataSetColumn="MoeinCode" />
+              <Mapping SourceColumn="MoeinName" DataSetColumn="MoeinName" />
+              <Mapping SourceColumn="TafsiliCode" DataSetColumn="TafsiliCode" />
+              <Mapping SourceColumn="TafsiliName" DataSetColumn="TafsiliName" />
+              <Mapping SourceColumn="ShakhsCode" DataSetColumn="ShakhsCode" />
+              <Mapping SourceColumn="ShakhsName" DataSetColumn="ShakhsName" />
+              <Mapping SourceColumn="Expr1" DataSetColumn="Expr1" />
+              <Mapping SourceColumn="Expr2" DataSetColumn="Expr2" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.View230_DailyBalanceTotal" DbObjectType="View" FillMethodModifier="Public" FillMethodName="FillByDptDateTotal" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByDptDateTotal" GeneratorSourceName="FillByDptDateTotal" GetMethodModifier="Public" GetMethodName="GetDataByDptDateTotal" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByDptDateTotal" UserSourceName="FillByDptDateTotal">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     DepartmentCode, KolCode, KolName, MoeinCode, MoeinName, TafsiliCode, TafsiliName, ShakhsCode, ShakhsName, SUM(Expr1) AS Expr1, 
+                      SUM(Expr2) AS Expr2
+FROM         View230_DailyBalanceTotal
+WHERE     (SanadDate BETWEEN @Param3 AND @Param4)
+GROUP BY DepartmentCode, KolCode, KolName, MoeinCode, MoeinName, TafsiliCode, TafsiliName, ShakhsCode, ShakhsName
+HAVING      (DepartmentCode = @Param2)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Param3" ColumnName="SanadDate" DataSourceName="FunComplexDB.dbo.View230_DailyBalanceTotal" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Param3" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="SanadDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="Param4" ColumnName="SanadDate" DataSourceName="FunComplexDB.dbo.View230_DailyBalanceTotal" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Param4" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="SanadDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param2" ColumnName="DepartmentCode" DataSourceName="FunComplexDB.dbo.View230_DailyBalanceTotal" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param2" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Table005_DepartmentConfigTableAdapter" GeneratorDataComponentClassName="Table005_DepartmentConfigTableAdapter" Name="Table005_DepartmentConfig" UserDataComponentName="Table005_DepartmentConfigTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.Table005_DepartmentConfig" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM [dbo].[Table005_DepartmentConfig] WHERE (([Id] = @Original_Id) AND ((@IsNull_ProcessCode = 1 AND [ProcessCode] IS NULL) OR ([ProcessCode] = @Original_ProcessCode)) AND ((@IsNull_ProcessName = 1 AND [ProcessName] IS NULL) OR ([ProcessName] = @Original_ProcessName)) AND ((@IsNull_DepartmentCode = 1 AND [DepartmentCode] IS NULL) OR ([DepartmentCode] = @Original_DepartmentCode)) AND ((@IsNull_ValueCode = 1 AND [ValueCode] IS NULL) OR ([ValueCode] = @Original_ValueCode)) AND ((@IsNull_ValueName = 1 AND [ValueName] IS NULL) OR ([ValueName] = @Original_ValueName)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@Original_Id" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_ProcessCode" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="ProcessCode" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@Original_ProcessCode" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="ProcessCode" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_ProcessName" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="ProcessName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_ProcessName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ProcessName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_DepartmentCode" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DepartmentCode" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_DepartmentCode" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_ValueCode" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="ValueCode" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@Original_ValueCode" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="ValueCode" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_ValueName" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="ValueName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_ValueName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ValueName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [dbo].[Table005_DepartmentConfig] ([ProcessCode], [ProcessName], [DepartmentCode], [ValueCode], [ValueName]) VALUES (@ProcessCode, @ProcessName, @DepartmentCode, @ValueCode, @ValueName);
+SELECT Id, ProcessCode, ProcessName, DepartmentCode, ValueCode, ValueName FROM Table005_DepartmentConfig WHERE (Id = SCOPE_IDENTITY())</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@ProcessCode" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="ProcessCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ProcessName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ProcessName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@DepartmentCode" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@ValueCode" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="ValueCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ValueName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ValueName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT Id, ProcessCode, ProcessName, DepartmentCode, ValueCode, ValueName FROM dbo.Table005_DepartmentConfig</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE [dbo].[Table005_DepartmentConfig] SET [ProcessCode] = @ProcessCode, [ProcessName] = @ProcessName, [DepartmentCode] = @DepartmentCode, [ValueCode] = @ValueCode, [ValueName] = @ValueName WHERE (([Id] = @Original_Id) AND ((@IsNull_ProcessCode = 1 AND [ProcessCode] IS NULL) OR ([ProcessCode] = @Original_ProcessCode)) AND ((@IsNull_ProcessName = 1 AND [ProcessName] IS NULL) OR ([ProcessName] = @Original_ProcessName)) AND ((@IsNull_DepartmentCode = 1 AND [DepartmentCode] IS NULL) OR ([DepartmentCode] = @Original_DepartmentCode)) AND ((@IsNull_ValueCode = 1 AND [ValueCode] IS NULL) OR ([ValueCode] = @Original_ValueCode)) AND ((@IsNull_ValueName = 1 AND [ValueName] IS NULL) OR ([ValueName] = @Original_ValueName)));
+SELECT Id, ProcessCode, ProcessName, DepartmentCode, ValueCode, ValueName FROM Table005_DepartmentConfig WHERE (Id = @Id)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@ProcessCode" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="ProcessCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ProcessName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ProcessName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@DepartmentCode" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@ValueCode" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="ValueCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ValueName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ValueName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@Original_Id" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_ProcessCode" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="ProcessCode" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@Original_ProcessCode" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="ProcessCode" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_ProcessName" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="ProcessName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_ProcessName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ProcessName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_DepartmentCode" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DepartmentCode" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_DepartmentCode" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_ValueCode" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="ValueCode" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@Original_ValueCode" Precision="0" ProviderType="TinyInt" Scale="0" Size="0" SourceColumn="ValueCode" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_ValueName" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="ValueName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_ValueName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ValueName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Id" ColumnName="Id" DataSourceName="FunComplexDB.dbo.Table005_DepartmentConfig" DataTypeServer="tinyint" DbType="Byte" Direction="Input" ParameterName="@Id" Precision="0" ProviderType="TinyInt" Scale="0" Size="1" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="ProcessCode" DataSetColumn="ProcessCode" />
+              <Mapping SourceColumn="ProcessName" DataSetColumn="ProcessName" />
+              <Mapping SourceColumn="DepartmentCode" DataSetColumn="DepartmentCode" />
+              <Mapping SourceColumn="ValueCode" DataSetColumn="ValueCode" />
+              <Mapping SourceColumn="ValueName" DataSetColumn="ValueName" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.Table005_DepartmentConfig" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByDprtmntCd" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByDprtmntCd" GeneratorSourceName="FillByDprtmntCd" GetMethodModifier="Public" GetMethodName="GetDataByDprtmntCd" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByDprtmntCd" UserSourceName="FillByDprtmntCd">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     Id, ProcessCode, ProcessName, DepartmentCode, ValueCode, ValueName
+FROM         Table005_DepartmentConfig
+WHERE     (DepartmentCode = @Param1)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Param1" ColumnName="DepartmentCode" DataSourceName="FunComplexDB.dbo.Table005_DepartmentConfig" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View610_ConcumerMaterialTableAdapter" GeneratorDataComponentClassName="View610_ConcumerMaterialTableAdapter" Name="View610_ConcumerMaterial" UserDataComponentName="View610_ConcumerMaterialTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.View610_ConcumerMaterial" DbObjectType="View" FillMethodModifier="Public" FillMethodName="FillByDpDate" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetDataByDpDate" GeneratorSourceName="FillByDpDate" GetMethodModifier="Public" GetMethodName="GetDataByDpDate" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByDpDate" UserSourceName="FillByDpDate">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     MenuGroupCode, ItemCode, ItemName, SUM(ItemQty) AS SumQtyMenu, GoodsCode, GoodsName, GoodsProperty, GoodsUnitPrice, GoodsAmount, 
+                      GoodsUnit, SUM(ConsumerMaterial) AS SmConcumerGood
+FROM         View610_ConcumerMaterial
+WHERE     (OrderDate BETWEEN @Param1 AND @Param2) AND (DepartmentCode = @Param3)
+GROUP BY MenuGroupCode, ItemCode, ItemName, GoodsCode, GoodsName, GoodsProperty, GoodsUnitPrice, GoodsUnit, GoodsAmount</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param1" ColumnName="OrderDate" DataSourceName="FunComplexDB.dbo.View610_ConcumerMaterial" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param2" ColumnName="OrderDate" DataSourceName="FunComplexDB.dbo.View610_ConcumerMaterial" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param2" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param3" ColumnName="DepartmentCode" DataSourceName="FunComplexDB.dbo.View610_ConcumerMaterial" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param3" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="MenuGroupCode" DataSetColumn="MenuGroupCode" />
+              <Mapping SourceColumn="ItemCode" DataSetColumn="ItemCode" />
+              <Mapping SourceColumn="ItemName" DataSetColumn="ItemName" />
+              <Mapping SourceColumn="SumQtyMenu" DataSetColumn="SumQtyMenu" />
+              <Mapping SourceColumn="GoodsCode" DataSetColumn="GoodsCode" />
+              <Mapping SourceColumn="GoodsName" DataSetColumn="GoodsName" />
+              <Mapping SourceColumn="GoodsProperty" DataSetColumn="GoodsProperty" />
+              <Mapping SourceColumn="GoodsUnitPrice" DataSetColumn="GoodsUnitPrice" />
+              <Mapping SourceColumn="GoodsAmount" DataSetColumn="GoodsAmount" />
+              <Mapping SourceColumn="GoodsUnit" DataSetColumn="GoodsUnit" />
+              <Mapping SourceColumn="SmConcumerGood" DataSetColumn="SmConcumerGood" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Table550_TransactionOfGoodsTableAdapter" GeneratorDataComponentClassName="Table550_TransactionOfGoodsTableAdapter" Name="Table550_TransactionOfGoods" UserDataComponentName="Table550_TransactionOfGoodsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.Table550_TransactionOfGoods" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM [Table550_TransactionOfGoods] WHERE (([IdHeader] = @Original_IdHeader) AND ([TransactionType] = @Original_TransactionType) AND ((@IsNull_TransactionNo = 1 AND [TransactionNo] IS NULL) OR ([TransactionNo] = @Original_TransactionNo)) AND ([TransactionDate] = @Original_TransactionDate) AND ((@IsNull_AuthorityType = 1 AND [AuthorityType] IS NULL) OR ([AuthorityType] = @Original_AuthorityType)) AND ((@IsNull_AuthorityNo = 1 AND [AuthorityNo] IS NULL) OR ([AuthorityNo] = @Original_AuthorityNo)) AND ((@IsNull_DarkhastKonandeh = 1 AND [DarkhastKonandeh] IS NULL) OR ([DarkhastKonandeh] = @Original_DarkhastKonandeh)) AND ([GirandehDpCd] = @Original_GirandehDpCd) AND ([GirandehShCd] = @Original_GirandehShCd) AND ((@IsNull_Hamel = 1 AND [Hamel] IS NULL) OR ([Hamel] = @Original_Hamel)) AND ((@IsNull_TransactionDes = 1 AND [TransactionDes] IS NULL) OR ([TransactionDes] = @Original_TransactionDes)) AND ((@IsNull_LastDateTime = 1 AND [LastDateTime] IS NULL) OR ([LastDateTime] = @Original_LastDateTime)) AND ((@IsNull_LastUser = 1 AND [LastUser] IS NULL) OR ([LastUser] = @Original_LastUser)) AND ([SanadAutoNo] = @Original_SanadAutoNo) AND ([AccountinConfirm] = @Original_AccountinConfirm) AND ([TahvilDahandehSh] = @Original_TahvilDahandehSh) AND ([TahvilDahandehDp] = @Original_TahvilDahandehDp))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@Original_IdHeader" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="IdHeader" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_TransactionType" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TransactionType" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_TransactionNo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="TransactionNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@Original_TransactionNo" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="TransactionNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_TransactionDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TransactionDate" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_AuthorityType" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="AuthorityType" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_AuthorityType" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="AuthorityType" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_AuthorityNo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="AuthorityNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_AuthorityNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="AuthorityNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_DarkhastKonandeh" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DarkhastKonandeh" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_DarkhastKonandeh" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DarkhastKonandeh" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_GirandehDpCd" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="GirandehDpCd" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_GirandehShCd" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="GirandehShCd" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Hamel" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Hamel" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_Hamel" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Hamel" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_TransactionDes" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="TransactionDes" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_TransactionDes" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TransactionDes" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_LastDateTime" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="LastDateTime" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_LastDateTime" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="LastDateTime" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_LastUser" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="LastUser" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_LastUser" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="LastUser" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@Original_SanadAutoNo" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="SanadAutoNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="@Original_AccountinConfirm" Precision="0" ProviderType="Bit" Scale="0" Size="0" SourceColumn="AccountinConfirm" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_TahvilDahandehSh" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TahvilDahandehSh" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_TahvilDahandehDp" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TahvilDahandehDp" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [Table550_TransactionOfGoods] ([TransactionType], [TransactionNo], [TransactionDate], [AuthorityType], [AuthorityNo], [DarkhastKonandeh], [GirandehDpCd], [GirandehShCd], [Hamel], [TransactionDes], [LastDateTime], [LastUser], [SanadAutoNo], [AccountinConfirm], [TahvilDahandehSh], [TahvilDahandehDp]) VALUES (@TransactionType, @TransactionNo, @TransactionDate, @AuthorityType, @AuthorityNo, @DarkhastKonandeh, @GirandehDpCd, @GirandehShCd, @Hamel, @TransactionDes, @LastDateTime, @LastUser, @SanadAutoNo, @AccountinConfirm, @TahvilDahandehSh, @TahvilDahandehDp);
+SELECT IdHeader, TransactionType, TransactionNo, TransactionDate, AuthorityType, AuthorityNo, DarkhastKonandeh, GirandehDpCd, GirandehShCd, Hamel, TransactionDes, LastDateTime, LastUser, SanadAutoNo, AccountinConfirm, TahvilDahandehSh, TahvilDahandehDp FROM Table550_TransactionOfGoods WHERE (IdHeader = SCOPE_IDENTITY())</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@TransactionType" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TransactionType" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@TransactionNo" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="TransactionNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@TransactionDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TransactionDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@AuthorityType" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="AuthorityType" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@AuthorityNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="AuthorityNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DarkhastKonandeh" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DarkhastKonandeh" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@GirandehDpCd" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="GirandehDpCd" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@GirandehShCd" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="GirandehShCd" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Hamel" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Hamel" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@TransactionDes" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TransactionDes" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@LastDateTime" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="LastDateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@LastUser" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="LastUser" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@SanadAutoNo" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="SanadAutoNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="@AccountinConfirm" Precision="0" ProviderType="Bit" Scale="0" Size="0" SourceColumn="AccountinConfirm" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@TahvilDahandehSh" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TahvilDahandehSh" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@TahvilDahandehDp" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TahvilDahandehDp" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     IdHeader, TransactionType, TransactionNo, TransactionDate, AuthorityType, AuthorityNo, DarkhastKonandeh, GirandehDpCd, GirandehShCd, Hamel, 
+                      TransactionDes, LastDateTime, LastUser, SanadAutoNo, AccountinConfirm, TahvilDahandehSh, TahvilDahandehDp
+FROM         Table550_TransactionOfGoods</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE [Table550_TransactionOfGoods] SET [TransactionType] = @TransactionType, [TransactionNo] = @TransactionNo, [TransactionDate] = @TransactionDate, [AuthorityType] = @AuthorityType, [AuthorityNo] = @AuthorityNo, [DarkhastKonandeh] = @DarkhastKonandeh, [GirandehDpCd] = @GirandehDpCd, [GirandehShCd] = @GirandehShCd, [Hamel] = @Hamel, [TransactionDes] = @TransactionDes, [LastDateTime] = @LastDateTime, [LastUser] = @LastUser, [SanadAutoNo] = @SanadAutoNo, [AccountinConfirm] = @AccountinConfirm, [TahvilDahandehSh] = @TahvilDahandehSh, [TahvilDahandehDp] = @TahvilDahandehDp WHERE (([IdHeader] = @Original_IdHeader) AND ([TransactionType] = @Original_TransactionType) AND ((@IsNull_TransactionNo = 1 AND [TransactionNo] IS NULL) OR ([TransactionNo] = @Original_TransactionNo)) AND ([TransactionDate] = @Original_TransactionDate) AND ((@IsNull_AuthorityType = 1 AND [AuthorityType] IS NULL) OR ([AuthorityType] = @Original_AuthorityType)) AND ((@IsNull_AuthorityNo = 1 AND [AuthorityNo] IS NULL) OR ([AuthorityNo] = @Original_AuthorityNo)) AND ((@IsNull_DarkhastKonandeh = 1 AND [DarkhastKonandeh] IS NULL) OR ([DarkhastKonandeh] = @Original_DarkhastKonandeh)) AND ([GirandehDpCd] = @Original_GirandehDpCd) AND ([GirandehShCd] = @Original_GirandehShCd) AND ((@IsNull_Hamel = 1 AND [Hamel] IS NULL) OR ([Hamel] = @Original_Hamel)) AND ((@IsNull_TransactionDes = 1 AND [TransactionDes] IS NULL) OR ([TransactionDes] = @Original_TransactionDes)) AND ((@IsNull_LastDateTime = 1 AND [LastDateTime] IS NULL) OR ([LastDateTime] = @Original_LastDateTime)) AND ((@IsNull_LastUser = 1 AND [LastUser] IS NULL) OR ([LastUser] = @Original_LastUser)) AND ([SanadAutoNo] = @Original_SanadAutoNo) AND ([AccountinConfirm] = @Original_AccountinConfirm) AND ([TahvilDahandehSh] = @Original_TahvilDahandehSh) AND ([TahvilDahandehDp] = @Original_TahvilDahandehDp));
+SELECT IdHeader, TransactionType, TransactionNo, TransactionDate, AuthorityType, AuthorityNo, DarkhastKonandeh, GirandehDpCd, GirandehShCd, Hamel, TransactionDes, LastDateTime, LastUser, SanadAutoNo, AccountinConfirm, TahvilDahandehSh, TahvilDahandehDp FROM Table550_TransactionOfGoods WHERE (IdHeader = @IdHeader)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@TransactionType" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TransactionType" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@TransactionNo" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="TransactionNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@TransactionDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TransactionDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@AuthorityType" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="AuthorityType" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@AuthorityNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="AuthorityNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DarkhastKonandeh" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DarkhastKonandeh" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@GirandehDpCd" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="GirandehDpCd" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@GirandehShCd" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="GirandehShCd" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Hamel" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Hamel" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@TransactionDes" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TransactionDes" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@LastDateTime" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="LastDateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@LastUser" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="LastUser" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@SanadAutoNo" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="SanadAutoNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="@AccountinConfirm" Precision="0" ProviderType="Bit" Scale="0" Size="0" SourceColumn="AccountinConfirm" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@TahvilDahandehSh" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TahvilDahandehSh" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@TahvilDahandehDp" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TahvilDahandehDp" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@Original_IdHeader" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="IdHeader" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_TransactionType" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TransactionType" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_TransactionNo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="TransactionNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@Original_TransactionNo" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="TransactionNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_TransactionDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TransactionDate" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_AuthorityType" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="AuthorityType" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_AuthorityType" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="AuthorityType" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_AuthorityNo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="AuthorityNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_AuthorityNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="AuthorityNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_DarkhastKonandeh" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DarkhastKonandeh" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_DarkhastKonandeh" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DarkhastKonandeh" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_GirandehDpCd" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="GirandehDpCd" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_GirandehShCd" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="GirandehShCd" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Hamel" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Hamel" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_Hamel" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Hamel" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_TransactionDes" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="TransactionDes" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_TransactionDes" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TransactionDes" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_LastDateTime" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="LastDateTime" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_LastDateTime" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="LastDateTime" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_LastUser" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="LastUser" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_LastUser" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="LastUser" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int64" Direction="Input" ParameterName="@Original_SanadAutoNo" Precision="0" ProviderType="BigInt" Scale="0" Size="0" SourceColumn="SanadAutoNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="@Original_AccountinConfirm" Precision="0" ProviderType="Bit" Scale="0" Size="0" SourceColumn="AccountinConfirm" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_TahvilDahandehSh" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TahvilDahandehSh" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int16" Direction="Input" ParameterName="@Original_TahvilDahandehDp" Precision="0" ProviderType="SmallInt" Scale="0" Size="0" SourceColumn="TahvilDahandehDp" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="IdHeader" ColumnName="IdHeader" DataSourceName="FunComplexDB.dbo.Table550_TransactionOfGoods" DataTypeServer="bigint" DbType="Int64" Direction="Input" ParameterName="@IdHeader" Precision="0" ProviderType="BigInt" Scale="0" Size="8" SourceColumn="IdHeader" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="IdHeader" DataSetColumn="IdHeader" />
+              <Mapping SourceColumn="TransactionType" DataSetColumn="TransactionType" />
+              <Mapping SourceColumn="TransactionNo" DataSetColumn="TransactionNo" />
+              <Mapping SourceColumn="TransactionDate" DataSetColumn="TransactionDate" />
+              <Mapping SourceColumn="AuthorityType" DataSetColumn="AuthorityType" />
+              <Mapping SourceColumn="AuthorityNo" DataSetColumn="AuthorityNo" />
+              <Mapping SourceColumn="DarkhastKonandeh" DataSetColumn="DarkhastKonandeh" />
+              <Mapping SourceColumn="GirandehDpCd" DataSetColumn="GirandehDpCd" />
+              <Mapping SourceColumn="GirandehShCd" DataSetColumn="GirandehShCd" />
+              <Mapping SourceColumn="Hamel" DataSetColumn="Hamel" />
+              <Mapping SourceColumn="TransactionDes" DataSetColumn="TransactionDes" />
+              <Mapping SourceColumn="LastDateTime" DataSetColumn="LastDateTime" />
+              <Mapping SourceColumn="LastUser" DataSetColumn="LastUser" />
+              <Mapping SourceColumn="SanadAutoNo" DataSetColumn="SanadAutoNo" />
+              <Mapping SourceColumn="AccountinConfirm" DataSetColumn="AccountinConfirm" />
+              <Mapping SourceColumn="TahvilDahandehSh" DataSetColumn="TahvilDahandehSh" />
+              <Mapping SourceColumn="TahvilDahandehDp" DataSetColumn="TahvilDahandehDp" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View610_ConcumerMaterialGroupedGoodTableAdapter" GeneratorDataComponentClassName="View610_ConcumerMaterialGroupedGoodTableAdapter" Name="View610_ConcumerMaterialGroupedGood" UserDataComponentName="View610_ConcumerMaterialGroupedGoodTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="FunComplexDB.dbo.View610_ConcumerMaterial" DbObjectType="View" FillMethodModifier="Public" FillMethodName="FillByGroupedGood" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetDataGroupedGood" GeneratorSourceName="FillByGroupedGood" GetMethodModifier="Public" GetMethodName="GetDataGroupedGood" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetDataGroupedGood" UserSourceName="FillByGroupedGood">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     GoodsCode, GoodsName, GoodsProperty, GoodsUnitPrice, GoodsUnit, SUM(ConsumerMaterial) AS SumConcumerGoods
+FROM         View610_ConcumerMaterial
+WHERE     (OrderDate BETWEEN @Param1 AND @Param2) AND (DepartmentCode = @Param3)
+GROUP BY GoodsCode, GoodsName, GoodsProperty, GoodsUnitPrice, GoodsUnit</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param1" ColumnName="OrderDate" DataSourceName="FunComplexDB.dbo.View610_ConcumerMaterial" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param2" ColumnName="OrderDate" DataSourceName="FunComplexDB.dbo.View610_ConcumerMaterial" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Param2" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param3" ColumnName="DepartmentCode" DataSourceName="FunComplexDB.dbo.View610_ConcumerMaterial" DataTypeServer="smallint" DbType="Int16" Direction="Input" ParameterName="@Param3" Precision="0" ProviderType="SmallInt" Scale="0" Size="2" SourceColumn="DepartmentCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="GoodsCode" DataSetColumn="GoodsCode" />
+              <Mapping SourceColumn="GoodsName" DataSetColumn="GoodsName" />
+              <Mapping SourceColumn="GoodsProperty" DataSetColumn="GoodsProperty" />
+              <Mapping SourceColumn="GoodsUnitPrice" DataSetColumn="GoodsUnitPrice" />
+              <Mapping SourceColumn="GoodsUnit" DataSetColumn="GoodsUnit" />
+              <Mapping SourceColumn="SumConcumerGoods" DataSetColumn="SumConcumerGoods" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Table950_CloseCashTableAdapter" GeneratorDataComponentClassName="Table950_CloseCashTableAdapter" Name="Table950_CloseCash" UserDataComponentName="Table950_CloseCashTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="Restaurant.dbo.Table950_CloseCash" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        ColumnId, Column01, Column02, Column03, Column04
+FROM            Table950_CloseCash
+WHERE        (Column01 &gt;= @Date1) AND (Column01 &lt;= @Date2) AND (Column02 &gt; 0) AND Column03 = @PARAM1</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date1" ColumnName="Column01" DataSourceName="Restaurant.dbo.Table950_CloseCash" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date1" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="Column01" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date2" ColumnName="Column01" DataSourceName="Restaurant.dbo.Table950_CloseCash" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date2" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="Column01" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="PARAM1" ColumnName="Column03" DataSourceName="Restaurant.dbo.Table950_CloseCash" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@PARAM1" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="Column03" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="ColumnId" DataSetColumn="ColumnId" />
+              <Mapping SourceColumn="Column01" DataSetColumn="Column01" />
+              <Mapping SourceColumn="Column02" DataSetColumn="Column02" />
+              <Mapping SourceColumn="Column03" DataSetColumn="Column03" />
+              <Mapping SourceColumn="Column04" DataSetColumn="Column04" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PRestaurant.dbo.Table950_CloseCash" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillAllBy" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy" GeneratorSourceName="FillAllBy" GetMethodModifier="Public" GetMethodName="GetDataBy" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillAllBy">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        ColumnId, Column01, Column02, Column03, Column04
+FROM            Table950_CloseCash
+WHERE        (Column01 &gt;= @Date1) AND (Column01 &lt;= @Date2) AND (Column02 &gt; 0)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date1" ColumnName="Column01" DataSourceName="PRestaurant.dbo.Table950_CloseCash" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date1" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="Column01" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date2" ColumnName="Column01" DataSourceName="PRestaurant.dbo.Table950_CloseCash" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date2" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="Column01" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PREST.dbo.Table950_CloseCash" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByLlimited" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy1" GeneratorSourceName="FillByLlimited" GetMethodModifier="Public" GetMethodName="GetDataBy1" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy1" UserSourceName="FillByLlimited">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     dbo.Table950_CloseCash.ColumnId, dbo.Table950_CloseCash.Column01, dbo.Table950_CloseCash.Column02, dbo.Table950_CloseCash.Column03, 
+                      dbo.Table950_CloseCash.Column04
+FROM         dbo.Table950_CloseCash INNER JOIN
+                      dbo.Table160_OrderTitle ON dbo.Table950_CloseCash.ColumnId = dbo.Table160_OrderTitle.CloseCashID
+WHERE     (dbo.Table950_CloseCash.Column01 &gt;= @Date1) AND (dbo.Table950_CloseCash.Column01 &lt;= @Date2) AND (dbo.Table950_CloseCash.Column02 &gt; 0) AND 
+                      (dbo.Table160_OrderTitle.Archive = 1)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date1" ColumnName="Column01" DataSourceName="PREST.dbo.Table950_CloseCash" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date1" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="Column01" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date2" ColumnName="Column01" DataSourceName="PREST.dbo.Table950_CloseCash" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date2" Precision="0" ProviderType="NVarChar" Scale="0" Size="10" SourceColumn="Column01" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Table160_OrderTitleTableAdapter" GeneratorDataComponentClassName="Table160_OrderTitleTableAdapter" Name="Table160_OrderTitle" UserDataComponentName="Table160_OrderTitleTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PREST.dbo.Table160_OrderTitle" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT IdTitle, OrderDate, OrderDateTime, OrderNo, ServicingCode, SaleTypeCode, ShakhsCode, OrderDes, SumPriceOrder, Discount1, Discount2, DiscountDes, ServiceSum, NetSumPrice, NetSumText, OrderTax, IsCancel, DraftId, DepartmentCode, LastUser, SeatTypeCode, SeatId, SeatName, LastTimeDoing, SanadAutoNo, Status, PayCash, PayCredit, PayCard, CreditUser, StausPay, BankId, PayCreditCard, CardNumber, IsClosed, CloseCashID, PayCreditCardId FROM Table160_OrderTitle WHERE (CloseCashID IN (SELECT ColumnId FROM Table950_CloseCash WHERE (OrderDate &gt;= @Date1) AND (OrderDate &lt;= @Date2) AND (CreateUser = @PARAM1)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date1" ColumnName="OrderDate" DataSourceName="PREST.dbo.Table160_OrderTitle" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Date1" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date2" ColumnName="OrderDate" DataSourceName="PREST.dbo.Table160_OrderTitle" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Date2" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="PARAM1" ColumnName="CreateUser" DataSourceName="PREST.dbo.Table160_OrderTitle" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@PARAM1" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="CreateUser" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="IdTitle" DataSetColumn="IdTitle" />
+              <Mapping SourceColumn="OrderDate" DataSetColumn="OrderDate" />
+              <Mapping SourceColumn="OrderDateTime" DataSetColumn="OrderDateTime" />
+              <Mapping SourceColumn="OrderNo" DataSetColumn="OrderNo" />
+              <Mapping SourceColumn="ServicingCode" DataSetColumn="ServicingCode" />
+              <Mapping SourceColumn="SaleTypeCode" DataSetColumn="SaleTypeCode" />
+              <Mapping SourceColumn="ShakhsCode" DataSetColumn="ShakhsCode" />
+              <Mapping SourceColumn="OrderDes" DataSetColumn="OrderDes" />
+              <Mapping SourceColumn="SumPriceOrder" DataSetColumn="SumPriceOrder" />
+              <Mapping SourceColumn="Discount1" DataSetColumn="Discount1" />
+              <Mapping SourceColumn="Discount2" DataSetColumn="Discount2" />
+              <Mapping SourceColumn="DiscountDes" DataSetColumn="DiscountDes" />
+              <Mapping SourceColumn="ServiceSum" DataSetColumn="ServiceSum" />
+              <Mapping SourceColumn="NetSumPrice" DataSetColumn="NetSumPrice" />
+              <Mapping SourceColumn="NetSumText" DataSetColumn="NetSumText" />
+              <Mapping SourceColumn="OrderTax" DataSetColumn="OrderTax" />
+              <Mapping SourceColumn="DepartmentCode" DataSetColumn="DepartmentCode" />
+              <Mapping SourceColumn="LastUser" DataSetColumn="LastUser" />
+              <Mapping SourceColumn="SeatTypeCode" DataSetColumn="SeatTypeCode" />
+              <Mapping SourceColumn="SeatId" DataSetColumn="SeatId" />
+              <Mapping SourceColumn="SeatName" DataSetColumn="SeatName" />
+              <Mapping SourceColumn="LastTimeDoing" DataSetColumn="LastTimeDoing" />
+              <Mapping SourceColumn="SanadAutoNo" DataSetColumn="SanadAutoNo" />
+              <Mapping SourceColumn="Status" DataSetColumn="Status" />
+              <Mapping SourceColumn="PayCash" DataSetColumn="PayCash" />
+              <Mapping SourceColumn="PayCredit" DataSetColumn="PayCredit" />
+              <Mapping SourceColumn="PayCard" DataSetColumn="PayCard" />
+              <Mapping SourceColumn="CreditUser" DataSetColumn="CreditUser" />
+              <Mapping SourceColumn="StausPay" DataSetColumn="StausPay" />
+              <Mapping SourceColumn="BankId" DataSetColumn="BankId" />
+              <Mapping SourceColumn="PayCreditCard" DataSetColumn="PayCreditCard" />
+              <Mapping SourceColumn="CardNumber" DataSetColumn="CardNumber" />
+              <Mapping SourceColumn="IsClosed" DataSetColumn="IsClosed" />
+              <Mapping SourceColumn="CloseCashID" DataSetColumn="CloseCashID" />
+              <Mapping SourceColumn="PayCreditCardId" DataSetColumn="PayCreditCardId" />
+              <Mapping SourceColumn="IsCancel" DataSetColumn="IsCancel" />
+              <Mapping SourceColumn="DraftId" DataSetColumn="DraftId" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PRestaurant.dbo.Table160_OrderTitle" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByAll" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy" GeneratorSourceName="FillByAll" GetMethodModifier="Public" GetMethodName="GetDataBy" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillByAll">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT BankId, CardNumber, CloseCashID, CreditUser, DepartmentCode, Discount1, Discount2, DiscountDes, DraftId, IdTitle, IsCancel, IsClosed, LastTimeDoing, LastUser, NetSumPrice, NetSumText, OrderDate, OrderDateTime, OrderDes, OrderNo, OrderTax, PayCard, PayCash, PayCredit, PayCreditCard, PayCreditCardId, SaleTypeCode, SanadAutoNo, SeatId, SeatName, SeatTypeCode, ServiceSum, ServicingCode, ShakhsCode, Status, StausPay, SumPriceOrder FROM Table160_OrderTitle WHERE (CloseCashID IN (SELECT ColumnId FROM Table950_CloseCash WHERE (Column01 &gt;= @Date1) AND (Column01 &lt;= @Date2)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date1" ColumnName="" DataSourceName="" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date1" Precision="0" Scale="0" Size="10" SourceColumn="" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date2" ColumnName="" DataSourceName="" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date2" Precision="0" Scale="0" Size="10" SourceColumn="" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PREST.dbo.Table160_OrderTitle" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByAllLimited" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy1" GeneratorSourceName="FillByAllLimited" GetMethodModifier="Public" GetMethodName="GetDataBy1" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy1" UserSourceName="FillByAllLimited">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT BankId, CardNumber, CloseCashID, CreditUser, DepartmentCode, Discount1, Discount2, DiscountDes, DraftId, IdTitle, IsCancel, IsClosed, LastTimeDoing, LastUser, NetSumPrice, NetSumText, OrderDate, OrderDateTime, OrderDes, OrderNo, OrderTax, PayCard, PayCash, PayCredit, PayCreditCard, PayCreditCardId, SaleTypeCode, SanadAutoNo, SeatId, SeatName, SeatTypeCode, ServiceSum, ServicingCode, ShakhsCode, Status, StausPay, SumPriceOrder FROM Table160_OrderTitle WHERE (CloseCashID IN (SELECT ColumnId FROM Table950_CloseCash WHERE (Column01 &gt;= @Date1) AND (Column01 &lt;= @Date2))) and Archive=1</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date1" ColumnName="" DataSourceName="" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date1" Precision="0" Scale="0" Size="10" SourceColumn="" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date2" ColumnName="" DataSourceName="" DataTypeServer="nvarchar(10)" DbType="String" Direction="Input" ParameterName="@Date2" Precision="0" Scale="0" Size="10" SourceColumn="" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectName="PREST.dbo.Table160_OrderTitle" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByLimited" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy2" GeneratorSourceName="FillByLimited" GetMethodModifier="Public" GetMethodName="GetDataBy2" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy2" UserSourceName="FillByLimited">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT     IdTitle, OrderDate, OrderDateTime, OrderNo, ServicingCode, SaleTypeCode, ShakhsCode, OrderDes, SumPriceOrder, Discount1, Discount2, DiscountDes, ServiceSum, 
+                      NetSumPrice, NetSumText, OrderTax, IsCancel, DraftId, DepartmentCode, LastUser, SeatTypeCode, SeatId, SeatName, LastTimeDoing, SanadAutoNo, Status, 
+                      PayCash, PayCredit, PayCard, CreditUser, StausPay, BankId, PayCreditCard, CardNumber, IsClosed, CloseCashID, PayCreditCardId
+FROM         dbo.Table160_OrderTitle
+WHERE     (CloseCashID IN
+                          (SELECT     ColumnId
+                             FROM         dbo.Table950_CloseCash
+                             WHERE     (dbo.Table160_OrderTitle.OrderDate &gt;= @Date1) AND (dbo.Table160_OrderTitle.OrderDate &lt;= @Date2) AND 
+                                                   (dbo.Table160_OrderTitle.CreateUser = @PARAM1))) AND (Archive = 1)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date1" ColumnName="OrderDate" DataSourceName="PREST.dbo.Table160_OrderTitle" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Date1" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Date2" ColumnName="OrderDate" DataSourceName="PREST.dbo.Table160_OrderTitle" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@Date2" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="OrderDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="PARAM1" ColumnName="CreateUser" DataSourceName="PREST.dbo.Table160_OrderTitle" DataTypeServer="nvarchar(50)" DbType="String" Direction="Input" ParameterName="@PARAM1" Precision="0" ProviderType="NVarChar" Scale="0" Size="50" SourceColumn="CreateUser" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet12_RestaurantReports" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet12_RestaurantReports" msprop:Generator_UserDSName="DataSet12_RestaurantReports">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="View230_AllSanadGrouped" msprop:Generator_UserTableName="View230_AllSanadGrouped" msprop:Generator_RowEvArgName="View230_AllSanadGroupedRowChangeEvent" msprop:Generator_TableVarName="tableView230_AllSanadGrouped" msprop:Generator_TablePropName="View230_AllSanadGrouped" msprop:Generator_RowDeletingName="View230_AllSanadGroupedRowDeleting" msprop:Generator_RowChangingName="View230_AllSanadGroupedRowChanging" msprop:Generator_RowDeletedName="View230_AllSanadGroupedRowDeleted" msprop:Generator_RowEvHandlerName="View230_AllSanadGroupedRowChangeEventHandler" msprop:Generator_TableClassName="View230_AllSanadGroupedDataTable" msprop:Generator_RowChangedName="View230_AllSanadGroupedRowChanged" msprop:Generator_RowClassName="View230_AllSanadGroupedRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SanadDate" msprop:Generator_ColumnVarNameInTable="columnSanadDate" msprop:Generator_ColumnPropNameInRow="SanadDate" msprop:Generator_ColumnPropNameInTable="SanadDateColumn" msprop:Generator_UserColumnName="SanadDate" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GroupCode" msprop:Generator_ColumnVarNameInTable="columnGroupCode" msprop:Generator_ColumnPropNameInRow="GroupCode" msprop:Generator_ColumnPropNameInTable="GroupCodeColumn" msprop:Generator_UserColumnName="GroupCode" type="xs:short" />
+              <xs:element name="GroupName" msprop:Generator_ColumnVarNameInTable="columnGroupName" msprop:Generator_ColumnPropNameInRow="GroupName" msprop:Generator_ColumnPropNameInTable="GroupNameColumn" msprop:Generator_UserColumnName="GroupName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="KolCode" msprop:Generator_ColumnVarNameInTable="columnKolCode" msprop:Generator_ColumnPropNameInRow="KolCode" msprop:Generator_ColumnPropNameInTable="KolCodeColumn" msprop:Generator_UserColumnName="KolCode">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="3" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="KolName" msprop:Generator_ColumnVarNameInTable="columnKolName" msprop:Generator_ColumnPropNameInRow="KolName" msprop:Generator_ColumnPropNameInTable="KolNameColumn" msprop:Generator_UserColumnName="KolName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MoeinCode" msprop:Generator_ColumnVarNameInTable="columnMoeinCode" msprop:Generator_ColumnPropNameInRow="MoeinCode" msprop:Generator_ColumnPropNameInTable="MoeinCodeColumn" msprop:Generator_UserColumnName="MoeinCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="3" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MoeinName" msprop:Generator_ColumnVarNameInTable="columnMoeinName" msprop:Generator_ColumnPropNameInRow="MoeinName" msprop:Generator_ColumnPropNameInTable="MoeinNameColumn" msprop:Generator_UserColumnName="MoeinName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TafsiliCode" msprop:Generator_ColumnVarNameInTable="columnTafsiliCode" msprop:Generator_ColumnPropNameInRow="TafsiliCode" msprop:Generator_ColumnPropNameInTable="TafsiliCodeColumn" msprop:Generator_UserColumnName="TafsiliCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="3" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TafsiliName" msprop:Generator_ColumnVarNameInTable="columnTafsiliName" msprop:Generator_ColumnPropNameInRow="TafsiliName" msprop:Generator_ColumnPropNameInTable="TafsiliNameColumn" msprop:Generator_UserColumnName="TafsiliName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ShakhsCode" msprop:Generator_ColumnVarNameInTable="columnShakhsCode" msprop:Generator_ColumnPropNameInRow="ShakhsCode" msprop:Generator_ColumnPropNameInTable="ShakhsCodeColumn" msprop:Generator_UserColumnName="ShakhsCode" type="xs:short" minOccurs="0" />
+              <xs:element name="ShakhsName" msprop:Generator_ColumnVarNameInTable="columnShakhsName" msprop:Generator_ColumnPropNameInRow="ShakhsName" msprop:Generator_ColumnPropNameInTable="ShakhsNameColumn" msprop:Generator_UserColumnName="ShakhsName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DepartmentCode" msprop:Generator_ColumnVarNameInTable="columnDepartmentCode" msprop:Generator_ColumnPropNameInRow="DepartmentCode" msprop:Generator_ColumnPropNameInTable="DepartmentCodeColumn" msprop:Generator_UserColumnName="DepartmentCode" type="xs:short" />
+              <xs:element name="UserName" msprop:Generator_ColumnVarNameInTable="columnUserName" msprop:Generator_ColumnPropNameInRow="UserName" msprop:Generator_ColumnPropNameInTable="UserNameColumn" msprop:Generator_UserColumnName="UserName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Expr1" msprop:Generator_ColumnVarNameInTable="columnExpr1" msprop:Generator_ColumnPropNameInRow="Expr1" msprop:Generator_ColumnPropNameInTable="Expr1Column" msprop:Generator_UserColumnName="Expr1" type="xs:long" minOccurs="0" />
+              <xs:element name="Expr2" msprop:Generator_ColumnVarNameInTable="columnExpr2" msprop:Generator_ColumnPropNameInRow="Expr2" msprop:Generator_ColumnPropNameInTable="Expr2Column" msprop:Generator_UserColumnName="Expr2" type="xs:long" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="View130_SumSaleByDate" msprop:Generator_UserTableName="View130_SumSaleByDate" msprop:Generator_RowEvArgName="View130_SumSaleByDateRowChangeEvent" msprop:Generator_TableVarName="tableView130_SumSaleByDate" msprop:Generator_TablePropName="View130_SumSaleByDate" msprop:Generator_RowDeletingName="View130_SumSaleByDateRowDeleting" msprop:Generator_RowChangingName="View130_SumSaleByDateRowChanging" msprop:Generator_RowDeletedName="View130_SumSaleByDateRowDeleted" msprop:Generator_RowEvHandlerName="View130_SumSaleByDateRowChangeEventHandler" msprop:Generator_TableClassName="View130_SumSaleByDateDataTable" msprop:Generator_RowChangedName="View130_SumSaleByDateRowChanged" msprop:Generator_RowClassName="View130_SumSaleByDateRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DepartmentCode" msprop:Generator_ColumnVarNameInTable="columnDepartmentCode" msprop:Generator_ColumnPropNameInRow="DepartmentCode" msprop:Generator_ColumnPropNameInTable="DepartmentCodeColumn" msprop:Generator_UserColumnName="DepartmentCode" type="xs:short" />
+              <xs:element name="LastUser" msprop:Generator_ColumnVarNameInTable="columnLastUser" msprop:Generator_ColumnPropNameInRow="LastUser" msprop:Generator_ColumnPropNameInTable="LastUserColumn" msprop:Generator_UserColumnName="LastUser" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrderDate" msprop:Generator_ColumnVarNameInTable="columnOrderDate" msprop:Generator_ColumnPropNameInRow="OrderDate" msprop:Generator_ColumnPropNameInTable="OrderDateColumn" msprop:Generator_UserColumnName="OrderDate">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SumPrice" msprop:Generator_ColumnVarNameInTable="columnSumPrice" msprop:Generator_ColumnPropNameInRow="SumPrice" msprop:Generator_ColumnPropNameInTable="SumPriceColumn" msprop:Generator_UserColumnName="SumPrice" type="xs:long" minOccurs="0" />
+              <xs:element name="SumDiscount" msprop:Generator_ColumnVarNameInTable="columnSumDiscount" msprop:Generator_ColumnPropNameInRow="SumDiscount" msprop:Generator_ColumnPropNameInTable="SumDiscountColumn" msprop:Generator_UserColumnName="SumDiscount" type="xs:int" minOccurs="0" />
+              <xs:element name="SumService" msprop:Generator_ColumnVarNameInTable="columnSumService" msprop:Generator_ColumnPropNameInRow="SumService" msprop:Generator_ColumnPropNameInTable="SumServiceColumn" msprop:Generator_UserColumnName="SumService" type="xs:int" minOccurs="0" />
+              <xs:element name="SumNet" msprop:Generator_ColumnVarNameInTable="columnSumNet" msprop:Generator_ColumnPropNameInRow="SumNet" msprop:Generator_ColumnPropNameInTable="SumNetColumn" msprop:Generator_UserColumnName="SumNet" type="xs:long" minOccurs="0" />
+              <xs:element name="SumTax" msprop:Generator_ColumnVarNameInTable="columnSumTax" msprop:Generator_ColumnPropNameInRow="SumTax" msprop:Generator_ColumnPropNameInTable="SumTaxColumn" msprop:Generator_UserColumnName="SumTax" type="xs:int" minOccurs="0" />
+              <xs:element name="Archive" msprop:Generator_ColumnVarNameInTable="columnArchive" msprop:Generator_ColumnPropNameInRow="Archive" msprop:Generator_ColumnPropNameInTable="ArchiveColumn" msprop:Generator_UserColumnName="Archive" type="xs:boolean" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="View140_SumSaleByMenu" msprop:Generator_UserTableName="View140_SumSaleByMenu" msprop:Generator_RowEvArgName="View140_SumSaleByMenuRowChangeEvent" msprop:Generator_TableVarName="tableView140_SumSaleByMenu" msprop:Generator_TablePropName="View140_SumSaleByMenu" msprop:Generator_RowDeletingName="View140_SumSaleByMenuRowDeleting" msprop:Generator_RowChangingName="View140_SumSaleByMenuRowChanging" msprop:Generator_RowDeletedName="View140_SumSaleByMenuRowDeleted" msprop:Generator_RowEvHandlerName="View140_SumSaleByMenuRowChangeEventHandler" msprop:Generator_TableClassName="View140_SumSaleByMenuDataTable" msprop:Generator_RowChangedName="View140_SumSaleByMenuRowChanged" msprop:Generator_RowClassName="View140_SumSaleByMenuRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DepartmentCode" msprop:Generator_ColumnVarNameInTable="columnDepartmentCode" msprop:Generator_ColumnPropNameInRow="DepartmentCode" msprop:Generator_ColumnPropNameInTable="DepartmentCodeColumn" msprop:Generator_UserColumnName="DepartmentCode" type="xs:short" />
+              <xs:element name="OrderDate" msprop:Generator_ColumnVarNameInTable="columnOrderDate" msprop:Generator_ColumnPropNameInRow="OrderDate" msprop:Generator_ColumnPropNameInTable="OrderDateColumn" msprop:Generator_UserColumnName="OrderDate">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_UserColumnName="ItemCode" type="xs:short" />
+              <xs:element name="SumQty" msprop:Generator_ColumnVarNameInTable="columnSumQty" msprop:Generator_ColumnPropNameInRow="SumQty" msprop:Generator_ColumnPropNameInTable="SumQtyColumn" msprop:Generator_UserColumnName="SumQty" type="xs:int" minOccurs="0" />
+              <xs:element name="SumPrice" msprop:Generator_ColumnVarNameInTable="columnSumPrice" msprop:Generator_ColumnPropNameInRow="SumPrice" msprop:Generator_ColumnPropNameInTable="SumPriceColumn" msprop:Generator_UserColumnName="SumPrice" type="xs:long" minOccurs="0" />
+              <xs:element name="ItemName" msprop:Generator_ColumnVarNameInTable="columnItemName" msprop:Generator_ColumnPropNameInRow="ItemName" msprop:Generator_ColumnPropNameInTable="ItemNameColumn" msprop:Generator_UserColumnName="ItemName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MenuGroupCode" msprop:Generator_ColumnVarNameInTable="columnMenuGroupCode" msprop:Generator_ColumnPropNameInRow="MenuGroupCode" msprop:Generator_ColumnPropNameInTable="MenuGroupCodeColumn" msprop:Generator_UserColumnName="MenuGroupCode" type="xs:short" />
+              <xs:element name="Archive" msprop:Generator_ColumnVarNameInTable="columnArchive" msprop:Generator_ColumnPropNameInRow="Archive" msprop:Generator_ColumnPropNameInTable="ArchiveColumn" msprop:Generator_UserColumnName="Archive" type="xs:boolean" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="View230_DailyBalanceTotal" msprop:Generator_UserTableName="View230_DailyBalanceTotal" msprop:Generator_RowEvArgName="View230_DailyBalanceTotalRowChangeEvent" msprop:Generator_TableVarName="tableView230_DailyBalanceTotal" msprop:Generator_TablePropName="View230_DailyBalanceTotal" msprop:Generator_RowDeletingName="View230_DailyBalanceTotalRowDeleting" msprop:Generator_RowChangingName="View230_DailyBalanceTotalRowChanging" msprop:Generator_RowDeletedName="View230_DailyBalanceTotalRowDeleted" msprop:Generator_RowEvHandlerName="View230_DailyBalanceTotalRowChangeEventHandler" msprop:Generator_TableClassName="View230_DailyBalanceTotalDataTable" msprop:Generator_RowChangedName="View230_DailyBalanceTotalRowChanged" msprop:Generator_RowClassName="View230_DailyBalanceTotalRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SanadDate" msprop:Generator_ColumnVarNameInTable="columnSanadDate" msprop:Generator_ColumnPropNameInRow="SanadDate" msprop:Generator_ColumnPropNameInTable="SanadDateColumn" msprop:Generator_UserColumnName="SanadDate" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DepartmentCode" msprop:Generator_ColumnVarNameInTable="columnDepartmentCode" msprop:Generator_ColumnPropNameInRow="DepartmentCode" msprop:Generator_ColumnPropNameInTable="DepartmentCodeColumn" msprop:Generator_UserColumnName="DepartmentCode" type="xs:short" />
+              <xs:element name="KolCode" msprop:Generator_ColumnVarNameInTable="columnKolCode" msprop:Generator_ColumnPropNameInRow="KolCode" msprop:Generator_ColumnPropNameInTable="KolCodeColumn" msprop:Generator_UserColumnName="KolCode">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="3" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="KolName" msprop:Generator_ColumnVarNameInTable="columnKolName" msprop:Generator_ColumnPropNameInRow="KolName" msprop:Generator_ColumnPropNameInTable="KolNameColumn" msprop:Generator_UserColumnName="KolName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MoeinCode" msprop:Generator_ColumnVarNameInTable="columnMoeinCode" msprop:Generator_ColumnPropNameInRow="MoeinCode" msprop:Generator_ColumnPropNameInTable="MoeinCodeColumn" msprop:Generator_UserColumnName="MoeinCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="3" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MoeinName" msprop:Generator_ColumnVarNameInTable="columnMoeinName" msprop:Generator_ColumnPropNameInRow="MoeinName" msprop:Generator_ColumnPropNameInTable="MoeinNameColumn" msprop:Generator_UserColumnName="MoeinName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TafsiliCode" msprop:Generator_ColumnVarNameInTable="columnTafsiliCode" msprop:Generator_ColumnPropNameInRow="TafsiliCode" msprop:Generator_ColumnPropNameInTable="TafsiliCodeColumn" msprop:Generator_UserColumnName="TafsiliCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="3" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TafsiliName" msprop:Generator_ColumnVarNameInTable="columnTafsiliName" msprop:Generator_ColumnPropNameInRow="TafsiliName" msprop:Generator_ColumnPropNameInTable="TafsiliNameColumn" msprop:Generator_UserColumnName="TafsiliName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ShakhsCode" msprop:Generator_ColumnVarNameInTable="columnShakhsCode" msprop:Generator_ColumnPropNameInRow="ShakhsCode" msprop:Generator_ColumnPropNameInTable="ShakhsCodeColumn" msprop:Generator_UserColumnName="ShakhsCode" type="xs:short" minOccurs="0" />
+              <xs:element name="ShakhsName" msprop:Generator_ColumnVarNameInTable="columnShakhsName" msprop:Generator_ColumnPropNameInRow="ShakhsName" msprop:Generator_ColumnPropNameInTable="ShakhsNameColumn" msprop:Generator_UserColumnName="ShakhsName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Expr1" msprop:Generator_ColumnVarNameInTable="columnExpr1" msprop:Generator_ColumnPropNameInRow="Expr1" msprop:Generator_ColumnPropNameInTable="Expr1Column" msprop:Generator_UserColumnName="Expr1" type="xs:long" minOccurs="0" />
+              <xs:element name="Expr2" msprop:Generator_ColumnVarNameInTable="columnExpr2" msprop:Generator_ColumnPropNameInRow="Expr2" msprop:Generator_ColumnPropNameInTable="Expr2Column" msprop:Generator_UserColumnName="Expr2" type="xs:long" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table005_DepartmentConfig" msprop:Generator_UserTableName="Table005_DepartmentConfig" msprop:Generator_RowEvArgName="Table005_DepartmentConfigRowChangeEvent" msprop:Generator_TableVarName="tableTable005_DepartmentConfig" msprop:Generator_TablePropName="Table005_DepartmentConfig" msprop:Generator_RowDeletingName="Table005_DepartmentConfigRowDeleting" msprop:Generator_RowChangingName="Table005_DepartmentConfigRowChanging" msprop:Generator_RowDeletedName="Table005_DepartmentConfigRowDeleted" msprop:Generator_RowEvHandlerName="Table005_DepartmentConfigRowChangeEventHandler" msprop:Generator_TableClassName="Table005_DepartmentConfigDataTable" msprop:Generator_RowChangedName="Table005_DepartmentConfigRowChanged" msprop:Generator_RowClassName="Table005_DepartmentConfigRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="1" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="ProcessCode" msprop:Generator_ColumnVarNameInTable="columnProcessCode" msprop:Generator_ColumnPropNameInRow="ProcessCode" msprop:Generator_ColumnPropNameInTable="ProcessCodeColumn" msprop:Generator_UserColumnName="ProcessCode" type="xs:unsignedByte" default="0" />
+              <xs:element name="ProcessName" msprop:Generator_ColumnVarNameInTable="columnProcessName" msprop:Generator_ColumnPropNameInRow="ProcessName" msprop:Generator_ColumnPropNameInTable="ProcessNameColumn" msprop:Generator_UserColumnName="ProcessName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DepartmentCode" msprop:Generator_ColumnVarNameInTable="columnDepartmentCode" msprop:Generator_ColumnPropNameInRow="DepartmentCode" msprop:Generator_ColumnPropNameInTable="DepartmentCodeColumn" msprop:Generator_UserColumnName="DepartmentCode" type="xs:short" default="-1" />
+              <xs:element name="ValueCode" msprop:Generator_ColumnVarNameInTable="columnValueCode" msprop:Generator_ColumnPropNameInRow="ValueCode" msprop:Generator_ColumnPropNameInTable="ValueCodeColumn" msprop:Generator_UserColumnName="ValueCode" type="xs:unsignedByte" default="0" minOccurs="0" />
+              <xs:element name="ValueName" msprop:Generator_ColumnVarNameInTable="columnValueName" msprop:Generator_ColumnPropNameInRow="ValueName" msprop:Generator_ColumnPropNameInTable="ValueNameColumn" msprop:Generator_UserColumnName="ValueName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="View610_ConcumerMaterial" msprop:Generator_UserTableName="View610_ConcumerMaterial" msprop:Generator_RowEvArgName="View610_ConcumerMaterialRowChangeEvent" msprop:Generator_TableVarName="tableView610_ConcumerMaterial" msprop:Generator_TablePropName="View610_ConcumerMaterial" msprop:Generator_RowDeletingName="View610_ConcumerMaterialRowDeleting" msprop:Generator_RowChangingName="View610_ConcumerMaterialRowChanging" msprop:Generator_RowDeletedName="View610_ConcumerMaterialRowDeleted" msprop:Generator_RowEvHandlerName="View610_ConcumerMaterialRowChangeEventHandler" msprop:Generator_TableClassName="View610_ConcumerMaterialDataTable" msprop:Generator_RowChangedName="View610_ConcumerMaterialRowChanged" msprop:Generator_RowClassName="View610_ConcumerMaterialRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MenuGroupCode" msprop:Generator_ColumnVarNameInTable="columnMenuGroupCode" msprop:Generator_ColumnPropNameInRow="MenuGroupCode" msprop:Generator_ColumnPropNameInTable="MenuGroupCodeColumn" msprop:Generator_UserColumnName="MenuGroupCode" type="xs:short" />
+              <xs:element name="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_UserColumnName="ItemCode" type="xs:short" />
+              <xs:element name="ItemName" msprop:Generator_ColumnVarNameInTable="columnItemName" msprop:Generator_ColumnPropNameInRow="ItemName" msprop:Generator_ColumnPropNameInTable="ItemNameColumn" msprop:Generator_UserColumnName="ItemName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SumQtyMenu" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnSumQtyMenu" msprop:Generator_ColumnPropNameInRow="SumQtyMenu" msprop:Generator_ColumnPropNameInTable="SumQtyMenuColumn" msprop:Generator_UserColumnName="SumQtyMenu" type="xs:int" minOccurs="0" />
+              <xs:element name="GoodsCode" msprop:Generator_ColumnVarNameInTable="columnGoodsCode" msprop:Generator_ColumnPropNameInRow="GoodsCode" msprop:Generator_ColumnPropNameInTable="GoodsCodeColumn" msprop:Generator_UserColumnName="GoodsCode">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GoodsName" msprop:Generator_ColumnVarNameInTable="columnGoodsName" msprop:Generator_ColumnPropNameInRow="GoodsName" msprop:Generator_ColumnPropNameInTable="GoodsNameColumn" msprop:Generator_UserColumnName="GoodsName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GoodsProperty" msprop:Generator_ColumnVarNameInTable="columnGoodsProperty" msprop:Generator_ColumnPropNameInRow="GoodsProperty" msprop:Generator_ColumnPropNameInTable="GoodsPropertyColumn" msprop:Generator_UserColumnName="GoodsProperty" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GoodsUnitPrice" msprop:Generator_ColumnVarNameInTable="columnGoodsUnitPrice" msprop:Generator_ColumnPropNameInRow="GoodsUnitPrice" msprop:Generator_ColumnPropNameInTable="GoodsUnitPriceColumn" msprop:Generator_UserColumnName="GoodsUnitPrice" type="xs:int" />
+              <xs:element name="GoodsAmount" msprop:Generator_ColumnVarNameInTable="columnGoodsAmount" msprop:Generator_ColumnPropNameInRow="GoodsAmount" msprop:Generator_ColumnPropNameInTable="GoodsAmountColumn" msprop:Generator_UserColumnName="GoodsAmount" type="xs:double" />
+              <xs:element name="GoodsUnit" msprop:Generator_ColumnVarNameInTable="columnGoodsUnit" msprop:Generator_ColumnPropNameInRow="GoodsUnit" msprop:Generator_ColumnPropNameInTable="GoodsUnitColumn" msprop:Generator_UserColumnName="GoodsUnit">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SmConcumerGood" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnSmConcumerGood" msprop:Generator_ColumnPropNameInRow="SmConcumerGood" msprop:Generator_ColumnPropNameInTable="SmConcumerGoodColumn" msprop:Generator_UserColumnName="SmConcumerGood" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table550_TransactionOfGoods" msprop:Generator_UserTableName="Table550_TransactionOfGoods" msprop:Generator_RowEvArgName="Table550_TransactionOfGoodsRowChangeEvent" msprop:Generator_TableVarName="tableTable550_TransactionOfGoods" msprop:Generator_TablePropName="Table550_TransactionOfGoods" msprop:Generator_RowDeletingName="Table550_TransactionOfGoodsRowDeleting" msprop:Generator_RowChangingName="Table550_TransactionOfGoodsRowChanging" msprop:Generator_RowDeletedName="Table550_TransactionOfGoodsRowDeleted" msprop:Generator_RowEvHandlerName="Table550_TransactionOfGoodsRowChangeEventHandler" msprop:Generator_TableClassName="Table550_TransactionOfGoodsDataTable" msprop:Generator_RowChangedName="Table550_TransactionOfGoodsRowChanged" msprop:Generator_RowClassName="Table550_TransactionOfGoodsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IdHeader" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnIdHeader" msprop:Generator_ColumnPropNameInRow="IdHeader" msprop:Generator_ColumnPropNameInTable="IdHeaderColumn" msprop:Generator_UserColumnName="IdHeader" type="xs:long" />
+              <xs:element name="TransactionType" msprop:Generator_ColumnVarNameInTable="columnTransactionType" msprop:Generator_ColumnPropNameInRow="TransactionType" msprop:Generator_ColumnPropNameInTable="TransactionTypeColumn" msprop:Generator_UserColumnName="TransactionType" type="xs:short" />
+              <xs:element name="TransactionNo" msprop:Generator_ColumnVarNameInTable="columnTransactionNo" msprop:Generator_ColumnPropNameInRow="TransactionNo" msprop:Generator_ColumnPropNameInTable="TransactionNoColumn" msprop:Generator_UserColumnName="TransactionNo" type="xs:long" minOccurs="0" />
+              <xs:element name="TransactionDate" msprop:Generator_ColumnVarNameInTable="columnTransactionDate" msprop:Generator_ColumnPropNameInRow="TransactionDate" msprop:Generator_ColumnPropNameInTable="TransactionDateColumn" msprop:Generator_UserColumnName="TransactionDate">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AuthorityType" msprop:Generator_ColumnVarNameInTable="columnAuthorityType" msprop:Generator_ColumnPropNameInRow="AuthorityType" msprop:Generator_ColumnPropNameInTable="AuthorityTypeColumn" msprop:Generator_UserColumnName="AuthorityType" type="xs:short" minOccurs="0" />
+              <xs:element name="AuthorityNo" msprop:Generator_ColumnVarNameInTable="columnAuthorityNo" msprop:Generator_ColumnPropNameInRow="AuthorityNo" msprop:Generator_ColumnPropNameInTable="AuthorityNoColumn" msprop:Generator_UserColumnName="AuthorityNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DarkhastKonandeh" msprop:Generator_ColumnVarNameInTable="columnDarkhastKonandeh" msprop:Generator_ColumnPropNameInRow="DarkhastKonandeh" msprop:Generator_ColumnPropNameInTable="DarkhastKonandehColumn" msprop:Generator_UserColumnName="DarkhastKonandeh" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GirandehDpCd" msprop:Generator_ColumnVarNameInTable="columnGirandehDpCd" msprop:Generator_ColumnPropNameInRow="GirandehDpCd" msprop:Generator_ColumnPropNameInTable="GirandehDpCdColumn" msprop:Generator_UserColumnName="GirandehDpCd" type="xs:short" />
+              <xs:element name="GirandehShCd" msprop:Generator_ColumnVarNameInTable="columnGirandehShCd" msprop:Generator_ColumnPropNameInRow="GirandehShCd" msprop:Generator_ColumnPropNameInTable="GirandehShCdColumn" msprop:Generator_UserColumnName="GirandehShCd" type="xs:short" />
+              <xs:element name="Hamel" msprop:Generator_ColumnVarNameInTable="columnHamel" msprop:Generator_ColumnPropNameInRow="Hamel" msprop:Generator_ColumnPropNameInTable="HamelColumn" msprop:Generator_UserColumnName="Hamel" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TransactionDes" msprop:Generator_ColumnVarNameInTable="columnTransactionDes" msprop:Generator_ColumnPropNameInRow="TransactionDes" msprop:Generator_ColumnPropNameInTable="TransactionDesColumn" msprop:Generator_UserColumnName="TransactionDes" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LastDateTime" msprop:Generator_ColumnVarNameInTable="columnLastDateTime" msprop:Generator_ColumnPropNameInRow="LastDateTime" msprop:Generator_ColumnPropNameInTable="LastDateTimeColumn" msprop:Generator_UserColumnName="LastDateTime" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LastUser" msprop:Generator_ColumnVarNameInTable="columnLastUser" msprop:Generator_ColumnPropNameInRow="LastUser" msprop:Generator_ColumnPropNameInTable="LastUserColumn" msprop:Generator_UserColumnName="LastUser" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SanadAutoNo" msprop:Generator_ColumnVarNameInTable="columnSanadAutoNo" msprop:Generator_ColumnPropNameInRow="SanadAutoNo" msprop:Generator_ColumnPropNameInTable="SanadAutoNoColumn" msprop:Generator_UserColumnName="SanadAutoNo" type="xs:long" />
+              <xs:element name="AccountinConfirm" msprop:Generator_ColumnVarNameInTable="columnAccountinConfirm" msprop:Generator_ColumnPropNameInRow="AccountinConfirm" msprop:Generator_ColumnPropNameInTable="AccountinConfirmColumn" msprop:Generator_UserColumnName="AccountinConfirm" type="xs:boolean" />
+              <xs:element name="TahvilDahandehSh" msprop:Generator_ColumnVarNameInTable="columnTahvilDahandehSh" msprop:Generator_ColumnPropNameInRow="TahvilDahandehSh" msprop:Generator_ColumnPropNameInTable="TahvilDahandehShColumn" msprop:Generator_UserColumnName="TahvilDahandehSh" type="xs:short" />
+              <xs:element name="TahvilDahandehDp" msprop:Generator_ColumnVarNameInTable="columnTahvilDahandehDp" msprop:Generator_ColumnPropNameInRow="TahvilDahandehDp" msprop:Generator_ColumnPropNameInTable="TahvilDahandehDpColumn" msprop:Generator_UserColumnName="TahvilDahandehDp" type="xs:short" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="View610_ConcumerMaterialGroupedGood" msprop:Generator_UserTableName="View610_ConcumerMaterialGroupedGood" msprop:Generator_RowEvArgName="View610_ConcumerMaterialGroupedGoodRowChangeEvent" msprop:Generator_TableVarName="tableView610_ConcumerMaterialGroupedGood" msprop:Generator_TablePropName="View610_ConcumerMaterialGroupedGood" msprop:Generator_RowDeletingName="View610_ConcumerMaterialGroupedGoodRowDeleting" msprop:Generator_RowChangingName="View610_ConcumerMaterialGroupedGoodRowChanging" msprop:Generator_RowDeletedName="View610_ConcumerMaterialGroupedGoodRowDeleted" msprop:Generator_RowEvHandlerName="View610_ConcumerMaterialGroupedGoodRowChangeEventHandler" msprop:Generator_TableClassName="View610_ConcumerMaterialGroupedGoodDataTable" msprop:Generator_RowChangedName="View610_ConcumerMaterialGroupedGoodRowChanged" msprop:Generator_RowClassName="View610_ConcumerMaterialGroupedGoodRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="GoodsCode" msprop:Generator_ColumnVarNameInTable="columnGoodsCode" msprop:Generator_ColumnPropNameInRow="GoodsCode" msprop:Generator_ColumnPropNameInTable="GoodsCodeColumn" msprop:Generator_UserColumnName="GoodsCode">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GoodsName" msprop:Generator_ColumnVarNameInTable="columnGoodsName" msprop:Generator_ColumnPropNameInRow="GoodsName" msprop:Generator_ColumnPropNameInTable="GoodsNameColumn" msprop:Generator_UserColumnName="GoodsName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GoodsProperty" msprop:Generator_ColumnVarNameInTable="columnGoodsProperty" msprop:Generator_ColumnPropNameInRow="GoodsProperty" msprop:Generator_ColumnPropNameInTable="GoodsPropertyColumn" msprop:Generator_UserColumnName="GoodsProperty" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="GoodsUnitPrice" msprop:Generator_ColumnVarNameInTable="columnGoodsUnitPrice" msprop:Generator_ColumnPropNameInRow="GoodsUnitPrice" msprop:Generator_ColumnPropNameInTable="GoodsUnitPriceColumn" msprop:Generator_UserColumnName="GoodsUnitPrice" type="xs:int" />
+              <xs:element name="GoodsUnit" msprop:Generator_ColumnVarNameInTable="columnGoodsUnit" msprop:Generator_ColumnPropNameInRow="GoodsUnit" msprop:Generator_ColumnPropNameInTable="GoodsUnitColumn" msprop:Generator_UserColumnName="GoodsUnit">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SumConcumerGoods" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnSumConcumerGoods" msprop:Generator_ColumnPropNameInRow="SumConcumerGoods" msprop:Generator_ColumnPropNameInTable="SumConcumerGoodsColumn" msprop:Generator_UserColumnName="SumConcumerGoods" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table950_CloseCash" msprop:Generator_TableClassName="Table950_CloseCashDataTable" msprop:Generator_TableVarName="tableTable950_CloseCash" msprop:Generator_TablePropName="Table950_CloseCash" msprop:Generator_RowDeletingName="Table950_CloseCashRowDeleting" msprop:Generator_RowChangingName="Table950_CloseCashRowChanging" msprop:Generator_RowEvHandlerName="Table950_CloseCashRowChangeEventHandler" msprop:Generator_RowDeletedName="Table950_CloseCashRowDeleted" msprop:Generator_UserTableName="Table950_CloseCash" msprop:Generator_RowChangedName="Table950_CloseCashRowChanged" msprop:Generator_RowEvArgName="Table950_CloseCashRowChangeEvent" msprop:Generator_RowClassName="Table950_CloseCashRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ColumnId" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnColumnId" msprop:Generator_ColumnPropNameInRow="ColumnId" msprop:Generator_ColumnPropNameInTable="ColumnIdColumn" msprop:Generator_UserColumnName="ColumnId" type="xs:int" />
+              <xs:element name="Column01" msprop:Generator_ColumnVarNameInTable="columnColumn01" msprop:Generator_ColumnPropNameInRow="Column01" msprop:Generator_ColumnPropNameInTable="Column01Column" msprop:Generator_UserColumnName="Column01">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Column02" msprop:Generator_ColumnVarNameInTable="columnColumn02" msprop:Generator_ColumnPropNameInRow="Column02" msprop:Generator_ColumnPropNameInTable="Column02Column" msprop:Generator_UserColumnName="Column02" type="xs:int" />
+              <xs:element name="Column03" msprop:Generator_ColumnVarNameInTable="columnColumn03" msprop:Generator_ColumnPropNameInRow="Column03" msprop:Generator_ColumnPropNameInTable="Column03Column" msprop:Generator_UserColumnName="Column03">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Column04" msprop:Generator_ColumnVarNameInTable="columnColumn04" msprop:Generator_ColumnPropNameInRow="Column04" msprop:Generator_ColumnPropNameInTable="Column04Column" msprop:Generator_UserColumnName="Column04" type="xs:dateTime" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table160_OrderTitle" msprop:Generator_TableClassName="Table160_OrderTitleDataTable" msprop:Generator_TableVarName="tableTable160_OrderTitle" msprop:Generator_TablePropName="Table160_OrderTitle" msprop:Generator_RowDeletingName="Table160_OrderTitleRowDeleting" msprop:Generator_RowChangingName="Table160_OrderTitleRowChanging" msprop:Generator_RowEvHandlerName="Table160_OrderTitleRowChangeEventHandler" msprop:Generator_RowDeletedName="Table160_OrderTitleRowDeleted" msprop:Generator_UserTableName="Table160_OrderTitle" msprop:Generator_RowChangedName="Table160_OrderTitleRowChanged" msprop:Generator_RowEvArgName="Table160_OrderTitleRowChangeEvent" msprop:Generator_RowClassName="Table160_OrderTitleRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IdTitle" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnIdTitle" msprop:Generator_ColumnPropNameInRow="IdTitle" msprop:Generator_ColumnPropNameInTable="IdTitleColumn" msprop:Generator_UserColumnName="IdTitle" type="xs:int" />
+              <xs:element name="OrderDate" msprop:Generator_ColumnVarNameInTable="columnOrderDate" msprop:Generator_ColumnPropNameInRow="OrderDate" msprop:Generator_ColumnPropNameInTable="OrderDateColumn" msprop:Generator_UserColumnName="OrderDate">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrderDateTime" msprop:Generator_ColumnVarNameInTable="columnOrderDateTime" msprop:Generator_ColumnPropNameInRow="OrderDateTime" msprop:Generator_ColumnPropNameInTable="OrderDateTimeColumn" msprop:Generator_UserColumnName="OrderDateTime">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrderNo" msprop:Generator_ColumnVarNameInTable="columnOrderNo" msprop:Generator_ColumnPropNameInRow="OrderNo" msprop:Generator_ColumnPropNameInTable="OrderNoColumn" msprop:Generator_UserColumnName="OrderNo" type="xs:int" />
+              <xs:element name="ServicingCode" msprop:Generator_ColumnVarNameInTable="columnServicingCode" msprop:Generator_ColumnPropNameInRow="ServicingCode" msprop:Generator_ColumnPropNameInTable="ServicingCodeColumn" msprop:Generator_UserColumnName="ServicingCode" type="xs:short" />
+              <xs:element name="SaleTypeCode" msprop:Generator_ColumnVarNameInTable="columnSaleTypeCode" msprop:Generator_ColumnPropNameInRow="SaleTypeCode" msprop:Generator_ColumnPropNameInTable="SaleTypeCodeColumn" msprop:Generator_UserColumnName="SaleTypeCode" type="xs:short" minOccurs="0" />
+              <xs:element name="ShakhsCode" msprop:Generator_ColumnVarNameInTable="columnShakhsCode" msprop:Generator_ColumnPropNameInRow="ShakhsCode" msprop:Generator_ColumnPropNameInTable="ShakhsCodeColumn" msprop:Generator_UserColumnName="ShakhsCode" type="xs:short" />
+              <xs:element name="OrderDes" msprop:Generator_ColumnVarNameInTable="columnOrderDes" msprop:Generator_ColumnPropNameInRow="OrderDes" msprop:Generator_ColumnPropNameInTable="OrderDesColumn" msprop:Generator_UserColumnName="OrderDes" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SumPriceOrder" msprop:Generator_ColumnVarNameInTable="columnSumPriceOrder" msprop:Generator_ColumnPropNameInRow="SumPriceOrder" msprop:Generator_ColumnPropNameInTable="SumPriceOrderColumn" msprop:Generator_UserColumnName="SumPriceOrder" type="xs:long" />
+              <xs:element name="Discount1" msprop:Generator_ColumnVarNameInTable="columnDiscount1" msprop:Generator_ColumnPropNameInRow="Discount1" msprop:Generator_ColumnPropNameInTable="Discount1Column" msprop:Generator_UserColumnName="Discount1" type="xs:int" />
+              <xs:element name="Discount2" msprop:Generator_ColumnVarNameInTable="columnDiscount2" msprop:Generator_ColumnPropNameInRow="Discount2" msprop:Generator_ColumnPropNameInTable="Discount2Column" msprop:Generator_UserColumnName="Discount2" type="xs:int" />
+              <xs:element name="DiscountDes" msprop:Generator_ColumnVarNameInTable="columnDiscountDes" msprop:Generator_ColumnPropNameInRow="DiscountDes" msprop:Generator_ColumnPropNameInTable="DiscountDesColumn" msprop:Generator_UserColumnName="DiscountDes" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ServiceSum" msprop:Generator_ColumnVarNameInTable="columnServiceSum" msprop:Generator_ColumnPropNameInRow="ServiceSum" msprop:Generator_ColumnPropNameInTable="ServiceSumColumn" msprop:Generator_UserColumnName="ServiceSum" type="xs:int" />
+              <xs:element name="NetSumPrice" msprop:Generator_ColumnVarNameInTable="columnNetSumPrice" msprop:Generator_ColumnPropNameInRow="NetSumPrice" msprop:Generator_ColumnPropNameInTable="NetSumPriceColumn" msprop:Generator_UserColumnName="NetSumPrice" type="xs:long" />
+              <xs:element name="NetSumText" msprop:Generator_ColumnVarNameInTable="columnNetSumText" msprop:Generator_ColumnPropNameInRow="NetSumText" msprop:Generator_ColumnPropNameInTable="NetSumTextColumn" msprop:Generator_UserColumnName="NetSumText" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrderTax" msprop:Generator_ColumnVarNameInTable="columnOrderTax" msprop:Generator_ColumnPropNameInRow="OrderTax" msprop:Generator_ColumnPropNameInTable="OrderTaxColumn" msprop:Generator_UserColumnName="OrderTax" type="xs:int" />
+              <xs:element name="DepartmentCode" msprop:Generator_ColumnVarNameInTable="columnDepartmentCode" msprop:Generator_ColumnPropNameInRow="DepartmentCode" msprop:Generator_ColumnPropNameInTable="DepartmentCodeColumn" msprop:Generator_UserColumnName="DepartmentCode" type="xs:short" />
+              <xs:element name="LastUser" msprop:Generator_ColumnVarNameInTable="columnLastUser" msprop:Generator_ColumnPropNameInRow="LastUser" msprop:Generator_ColumnPropNameInTable="LastUserColumn" msprop:Generator_UserColumnName="LastUser" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SeatTypeCode" msprop:Generator_ColumnVarNameInTable="columnSeatTypeCode" msprop:Generator_ColumnPropNameInRow="SeatTypeCode" msprop:Generator_ColumnPropNameInTable="SeatTypeCodeColumn" msprop:Generator_UserColumnName="SeatTypeCode" type="xs:short" minOccurs="0" />
+              <xs:element name="SeatId" msprop:Generator_ColumnVarNameInTable="columnSeatId" msprop:Generator_ColumnPropNameInRow="SeatId" msprop:Generator_ColumnPropNameInTable="SeatIdColumn" msprop:Generator_UserColumnName="SeatId" type="xs:short" minOccurs="0" />
+              <xs:element name="SeatName" msprop:Generator_ColumnVarNameInTable="columnSeatName" msprop:Generator_ColumnPropNameInRow="SeatName" msprop:Generator_ColumnPropNameInTable="SeatNameColumn" msprop:Generator_UserColumnName="SeatName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LastTimeDoing" msprop:Generator_ColumnVarNameInTable="columnLastTimeDoing" msprop:Generator_ColumnPropNameInRow="LastTimeDoing" msprop:Generator_ColumnPropNameInTable="LastTimeDoingColumn" msprop:Generator_UserColumnName="LastTimeDoing" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SanadAutoNo" msprop:Generator_ColumnVarNameInTable="columnSanadAutoNo" msprop:Generator_ColumnPropNameInRow="SanadAutoNo" msprop:Generator_ColumnPropNameInTable="SanadAutoNoColumn" msprop:Generator_UserColumnName="SanadAutoNo" type="xs:int" />
+              <xs:element name="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_UserColumnName="Status" type="xs:boolean" minOccurs="0" />
+              <xs:element name="PayCash" msprop:Generator_ColumnVarNameInTable="columnPayCash" msprop:Generator_ColumnPropNameInRow="PayCash" msprop:Generator_ColumnPropNameInTable="PayCashColumn" msprop:Generator_UserColumnName="PayCash" type="xs:long" />
+              <xs:element name="PayCredit" msprop:Generator_ColumnVarNameInTable="columnPayCredit" msprop:Generator_ColumnPropNameInRow="PayCredit" msprop:Generator_ColumnPropNameInTable="PayCreditColumn" msprop:Generator_UserColumnName="PayCredit" type="xs:long" />
+              <xs:element name="PayCard" msprop:Generator_ColumnVarNameInTable="columnPayCard" msprop:Generator_ColumnPropNameInRow="PayCard" msprop:Generator_ColumnPropNameInTable="PayCardColumn" msprop:Generator_UserColumnName="PayCard" type="xs:long" />
+              <xs:element name="CreditUser" msprop:Generator_ColumnVarNameInTable="columnCreditUser" msprop:Generator_ColumnPropNameInRow="CreditUser" msprop:Generator_ColumnPropNameInTable="CreditUserColumn" msprop:Generator_UserColumnName="CreditUser" type="xs:int" minOccurs="0" />
+              <xs:element name="StausPay" msprop:Generator_ColumnVarNameInTable="columnStausPay" msprop:Generator_ColumnPropNameInRow="StausPay" msprop:Generator_ColumnPropNameInTable="StausPayColumn" msprop:Generator_UserColumnName="StausPay" type="xs:boolean" />
+              <xs:element name="BankId" msprop:Generator_ColumnVarNameInTable="columnBankId" msprop:Generator_ColumnPropNameInRow="BankId" msprop:Generator_ColumnPropNameInTable="BankIdColumn" msprop:Generator_UserColumnName="BankId" type="xs:short" minOccurs="0" />
+              <xs:element name="PayCreditCard" msprop:Generator_ColumnVarNameInTable="columnPayCreditCard" msprop:Generator_ColumnPropNameInRow="PayCreditCard" msprop:Generator_ColumnPropNameInTable="PayCreditCardColumn" msprop:Generator_UserColumnName="PayCreditCard" type="xs:long" />
+              <xs:element name="CardNumber" msprop:Generator_ColumnVarNameInTable="columnCardNumber" msprop:Generator_ColumnPropNameInRow="CardNumber" msprop:Generator_ColumnPropNameInTable="CardNumberColumn" msprop:Generator_UserColumnName="CardNumber" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="IsClosed" msprop:Generator_ColumnVarNameInTable="columnIsClosed" msprop:Generator_ColumnPropNameInRow="IsClosed" msprop:Generator_ColumnPropNameInTable="IsClosedColumn" msprop:Generator_UserColumnName="IsClosed" type="xs:boolean" default="false" />
+              <xs:element name="CloseCashID" msprop:Generator_ColumnVarNameInTable="columnCloseCashID" msprop:Generator_ColumnPropNameInRow="CloseCashID" msprop:Generator_ColumnPropNameInTable="CloseCashIDColumn" msprop:Generator_UserColumnName="CloseCashID" type="xs:int" minOccurs="0" />
+              <xs:element name="PayCreditCardId" msprop:Generator_ColumnVarNameInTable="columnPayCreditCardId" msprop:Generator_ColumnPropNameInRow="PayCreditCardId" msprop:Generator_ColumnPropNameInTable="PayCreditCardIdColumn" msprop:Generator_UserColumnName="PayCreditCardId" type="xs:int" minOccurs="0" />
+              <xs:element name="IsCancel" msprop:Generator_ColumnVarNameInTable="columnIsCancel" msprop:Generator_ColumnPropNameInRow="IsCancel" msprop:Generator_ColumnPropNameInTable="IsCancelColumn" msprop:Generator_UserColumnName="IsCancel" type="xs:boolean" default="false" />
+              <xs:element name="DraftId" msprop:Generator_ColumnVarNameInTable="columnDraftId" msprop:Generator_ColumnPropNameInRow="DraftId" msprop:Generator_ColumnPropNameInTable="DraftIdColumn" msprop:Generator_UserColumnName="DraftId" type="xs:int" default="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="dataTable_ShowCloseCash" msprop:Generator_TableClassName="dataTable_ShowCloseCashDataTable" msprop:Generator_TableVarName="tabledataTable_ShowCloseCash" msprop:Generator_TablePropName="dataTable_ShowCloseCash" msprop:Generator_RowDeletingName="dataTable_ShowCloseCashRowDeleting" msprop:Generator_RowChangingName="dataTable_ShowCloseCashRowChanging" msprop:Generator_RowEvHandlerName="dataTable_ShowCloseCashRowChangeEventHandler" msprop:Generator_RowDeletedName="dataTable_ShowCloseCashRowDeleted" msprop:Generator_UserTableName="dataTable_ShowCloseCash" msprop:Generator_RowChangedName="dataTable_ShowCloseCashRowChanged" msprop:Generator_RowEvArgName="dataTable_ShowCloseCashRowChangeEvent" msprop:Generator_RowClassName="dataTable_ShowCloseCashRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="OrderDate" msprop:Generator_ColumnVarNameInTable="columnOrderDate" msprop:Generator_ColumnPropNameInRow="OrderDate" msprop:Generator_ColumnPropNameInTable="OrderDateColumn" msprop:Generator_UserColumnName="OrderDate" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PayCash" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPayCash" msprop:Generator_ColumnPropNameInRow="PayCash" msprop:Generator_ColumnPropNameInTable="PayCashColumn" msprop:Generator_UserColumnName="PayCash" type="xs:long" minOccurs="0" />
+              <xs:element name="PayCreditCard" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPayCreditCard" msprop:Generator_ColumnPropNameInRow="PayCreditCard" msprop:Generator_ColumnPropNameInTable="PayCreditCardColumn" msprop:Generator_UserColumnName="PayCreditCard" type="xs:long" minOccurs="0" />
+              <xs:element name="PayCredit" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPayCredit" msprop:Generator_ColumnPropNameInRow="PayCredit" msprop:Generator_ColumnPropNameInTable="PayCreditColumn" msprop:Generator_UserColumnName="PayCredit" type="xs:long" minOccurs="0" />
+              <xs:element name="Discount1" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnDiscount1" msprop:Generator_ColumnPropNameInRow="Discount1" msprop:Generator_ColumnPropNameInTable="Discount1Column" msprop:Generator_UserColumnName="Discount1" type="xs:int" minOccurs="0" />
+              <xs:element name="ServiceSum" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnServiceSum" msprop:Generator_ColumnPropNameInRow="ServiceSum" msprop:Generator_ColumnPropNameInTable="ServiceSumColumn" msprop:Generator_UserColumnName="ServiceSum" type="xs:int" minOccurs="0" />
+              <xs:element name="NetSumPrice" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnNetSumPrice" msprop:Generator_ColumnPropNameInRow="NetSumPrice" msprop:Generator_ColumnPropNameInTable="NetSumPriceColumn" msprop:Generator_UserColumnName="NetSumPrice" type="xs:long" minOccurs="0" />
+              <xs:element name="SumPriceOrder" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnSumPriceOrder" msprop:Generator_ColumnPropNameInRow="SumPriceOrder" msprop:Generator_ColumnPropNameInTable="SumPriceOrderColumn" msprop:Generator_UserColumnName="SumPriceOrder" type="xs:long" minOccurs="0" />
+              <xs:element name="PayCard" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPayCard" msprop:Generator_ColumnPropNameInRow="PayCard" msprop:Generator_ColumnPropNameInTable="PayCardColumn" msprop:Generator_UserColumnName="PayCard" type="xs:long" minOccurs="0" />
+              <xs:element name="OrderTax" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnOrderTax" msprop:Generator_ColumnPropNameInRow="OrderTax" msprop:Generator_ColumnPropNameInTable="OrderTaxColumn" msprop:Generator_UserColumnName="OrderTax" type="xs:int" minOccurs="0" />
+              <xs:element name="CloseDate" msprop:Generator_ColumnVarNameInTable="columnCloseDate" msprop:Generator_ColumnPropNameInRow="CloseDate" msprop:Generator_ColumnPropNameInTable="CloseDateColumn" msprop:Generator_UserColumnName="CloseDate" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CloseUser" msprop:Generator_ColumnVarNameInTable="columnCloseUser" msprop:Generator_ColumnPropNameInRow="CloseUser" msprop:Generator_ColumnPropNameInTable="CloseUserColumn" msprop:Generator_UserColumnName="CloseUser" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CloseTime" msprop:Generator_ColumnVarNameInTable="columnCloseTime" msprop:Generator_ColumnPropNameInRow="CloseTime" msprop:Generator_ColumnPropNameInTable="CloseTimeColumn" msprop:Generator_UserColumnName="CloseTime" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="OrderDateTime" msprop:Generator_ColumnVarNameInTable="columnOrderDateTime" msprop:Generator_ColumnPropNameInRow="OrderDateTime" msprop:Generator_ColumnPropNameInTable="OrderDateTimeColumn" msprop:Generator_UserColumnName="OrderDateTime" type="xs:string" minOccurs="0" />
+              <xs:element name="CorpName" msprop:Generator_ColumnVarNameInTable="columnCorpName" msprop:Generator_ColumnPropNameInRow="CorpName" msprop:Generator_ColumnPropNameInTable="CorpNameColumn" msprop:Generator_UserColumnName="CorpName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="dataTable_AnalizeHeader" msprop:Generator_TableClassName="dataTable_AnalizeHeaderDataTable" msprop:Generator_TableVarName="tabledataTable_AnalizeHeader" msprop:Generator_TablePropName="dataTable_AnalizeHeader" msprop:Generator_RowDeletingName="dataTable_AnalizeHeaderRowDeleting" msprop:Generator_RowChangingName="dataTable_AnalizeHeaderRowChanging" msprop:Generator_RowEvHandlerName="dataTable_AnalizeHeaderRowChangeEventHandler" msprop:Generator_RowDeletedName="dataTable_AnalizeHeaderRowDeleted" msprop:Generator_UserTableName="dataTable_AnalizeHeader" msprop:Generator_RowChangedName="dataTable_AnalizeHeaderRowChanged" msprop:Generator_RowEvArgName="dataTable_AnalizeHeaderRowChangeEvent" msprop:Generator_RowClassName="dataTable_AnalizeHeaderRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_UserColumnName="ItemCode" type="xs:int" minOccurs="0" />
+              <xs:element name="ItemName" msprop:Generator_ColumnVarNameInTable="columnItemName" msprop:Generator_ColumnPropNameInRow="ItemName" msprop:Generator_ColumnPropNameInTable="ItemNameColumn" msprop:Generator_UserColumnName="ItemName" type="xs:string" minOccurs="0" />
+              <xs:element name="ItemQty" msprop:Generator_ColumnVarNameInTable="columnItemQty" msprop:Generator_ColumnPropNameInRow="ItemQty" msprop:Generator_ColumnPropNameInTable="ItemQtyColumn" msprop:Generator_UserColumnName="ItemQty" type="xs:short" default="0" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="dataTable_AnalizeDetail" msprop:Generator_TableClassName="dataTable_AnalizeDetailDataTable" msprop:Generator_TableVarName="tabledataTable_AnalizeDetail" msprop:Generator_TablePropName="dataTable_AnalizeDetail" msprop:Generator_RowDeletingName="dataTable_AnalizeDetailRowDeleting" msprop:Generator_RowChangingName="dataTable_AnalizeDetailRowChanging" msprop:Generator_RowEvHandlerName="dataTable_AnalizeDetailRowChangeEventHandler" msprop:Generator_RowDeletedName="dataTable_AnalizeDetailRowDeleted" msprop:Generator_UserTableName="dataTable_AnalizeDetail" msprop:Generator_RowChangedName="dataTable_AnalizeDetailRowChanged" msprop:Generator_RowEvArgName="dataTable_AnalizeDetailRowChangeEvent" msprop:Generator_RowClassName="dataTable_AnalizeDetailRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_UserColumnName="ItemCode" type="xs:int" minOccurs="0" />
+              <xs:element name="MaterialCode" msprop:Generator_ColumnVarNameInTable="columnMaterialCode" msprop:Generator_ColumnPropNameInRow="MaterialCode" msprop:Generator_ColumnPropNameInTable="MaterialCodeColumn" msprop:Generator_UserColumnName="MaterialCode" type="xs:int" minOccurs="0" />
+              <xs:element name="MaterialName" msprop:Generator_ColumnVarNameInTable="columnMaterialName" msprop:Generator_ColumnPropNameInRow="MaterialName" msprop:Generator_ColumnPropNameInTable="MaterialNameColumn" msprop:Generator_UserColumnName="MaterialName" type="xs:string" minOccurs="0" />
+              <xs:element name="MaterialAmount" msprop:Generator_ColumnVarNameInTable="columnMaterialAmount" msprop:Generator_ColumnPropNameInRow="MaterialAmount" msprop:Generator_ColumnPropNameInTable="MaterialAmountColumn" msprop:Generator_UserColumnName="MaterialAmount" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Table005_DepartmentConfig" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+    <xs:unique name="Table550_TransactionOfGoods_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Table550_TransactionOfGoods" />
+      <xs:field xpath="mstns:IdHeader" />
+    </xs:unique>
+    <xs:unique name="Table950_CloseCash_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Table950_CloseCash" />
+      <xs:field xpath="mstns:ColumnId" />
+    </xs:unique>
+    <xs:unique name="Table160_OrderTitle_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Table160_OrderTitle" />
+      <xs:field xpath="mstns:IdTitle" />
+    </xs:unique>
+    <xs:keyref name="FK_Table950_CloseCash_Table160_OrderTitle" refer="Table950_CloseCash_Constraint1" msprop:rel_Generator_UserChildTable="Table160_OrderTitle" msprop:rel_Generator_ChildPropName="GetTable160_OrderTitleRows" msprop:rel_Generator_UserRelationName="FK_Table950_CloseCash_Table160_OrderTitle" msprop:rel_Generator_RelationVarName="relationFK_Table950_CloseCash_Table160_OrderTitle" msprop:rel_Generator_UserParentTable="Table950_CloseCash" msprop:rel_Generator_ParentPropName="Table950_CloseCashRow">
+      <xs:selector xpath=".//mstns:Table160_OrderTitle" />
+      <xs:field xpath="mstns:CloseCashID" />
+    </xs:keyref>
+  </xs:element>
+</xs:schema>

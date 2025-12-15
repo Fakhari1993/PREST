@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="sumPriceOrderLabel.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="discount1Label.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="orderTaxLabel.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label2.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label4.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label5.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label6.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label7.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label8.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label9.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label10.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label1.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="servicingCodeLabel.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="netSumTextLabel.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="netSumPriceLabel.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="orderDesLabel.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="serviceRateLabel.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label12.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label13.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label14.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="label15.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <data name="gridEX2.BuiltInTextsData" xml:space="preserve">
+    <value>&lt;LocalizableData ID="LocalizableStrings" Collection="true"&gt;&lt;FilterRowConditionEqual&gt;برابر باشد&lt;/FilterRowConditionEqual&gt;&lt;FilterRowConditionNotEqual&gt;برابر نباشد&lt;/FilterRowConditionNotEqual&gt;&lt;FilterRowConditionGreaterThan&gt;بزرگتر از&lt;/FilterRowConditionGreaterThan&gt;&lt;FilterRowConditionGreaterThanOrEqual&gt;بزرگتر یا مساوی&lt;/FilterRowConditionGreaterThanOrEqual&gt;&lt;FilterRowConditionLessThan&gt;کوچکتر&lt;/FilterRowConditionLessThan&gt;&lt;FilterRowConditionLessThanOrEqual&gt;کوچکتر یا مساوی&lt;/FilterRowConditionLessThanOrEqual&gt;&lt;FilterRowConditionContains&gt;شامل باشد&lt;/FilterRowConditionContains&gt;&lt;FilterRowConditionNotContains&gt;شامل نباشد&lt;/FilterRowConditionNotContains&gt;&lt;FilterRowConditionEndsWith&gt;خاتمه یابد با&lt;/FilterRowConditionEndsWith&gt;&lt;FilterRowConditionBeginsWith&gt;شروع شود با&lt;/FilterRowConditionBeginsWith&gt;&lt;FilterRowConditionIsEmpty&gt;خالی باشد&lt;/FilterRowConditionIsEmpty&gt;&lt;FilterRowConditionNotIsEmpty&gt;خالی نباشد&lt;/FilterRowConditionNotIsEmpty&gt;&lt;FilterRowConditionClear&gt;حذف فیلتر&lt;/FilterRowConditionClear&gt;&lt;/LocalizableData&gt;</value>
+  </data>
+  <metadata name="table140_MenuItemBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>260, 56</value>
+  </metadata>
+  <metadata name="table130_MenuGroupBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>651, 17</value>
+  </metadata>
+  <metadata name="dataSet11_RestaurantSystem.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="gridEX2_DesignTimeLayout.LayoutString" xml:space="preserve">
+    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Key&gt;IBindingList&lt;/Key&gt;&lt;Caption&gt;IBindingList&lt;/Caption&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="MenuGroupCode"&gt;&lt;Caption&gt;MenuGroupCode&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;MenuGroupCode&lt;/DataMember&gt;&lt;Key&gt;MenuGroupCode&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;35&lt;/Width&gt;&lt;/Column0&gt;&lt;Column1 ID="ItemCode"&gt;&lt;Caption&gt;کد&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemCode&lt;/DataMember&gt;&lt;Key&gt;ItemCode&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;Width&gt;48&lt;/Width&gt;&lt;/Column1&gt;&lt;Column2 ID="ItemName"&gt;&lt;Caption&gt;شرح منو&lt;/Caption&gt;&lt;DataTypeCode&gt;String&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemName&lt;/DataMember&gt;&lt;Key&gt;ItemName&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;Width&gt;131&lt;/Width&gt;&lt;/Column2&gt;&lt;Column3 ID="ItemCount"&gt;&lt;Caption&gt;ItemCount&lt;/Caption&gt;&lt;DataTypeCode&gt;String&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemCount&lt;/DataMember&gt;&lt;Key&gt;ItemCount&lt;/Key&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;44&lt;/Width&gt;&lt;/Column3&gt;&lt;Column4 ID="ItemPrice"&gt;&lt;Caption&gt;قيمت واحد&lt;/Caption&gt;&lt;DataTypeCode&gt;Decimal&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemPrice&lt;/DataMember&gt;&lt;FormatString&gt;0,000&lt;/FormatString&gt;&lt;Key&gt;ItemPrice&lt;/Key&gt;&lt;Position&gt;4&lt;/Position&gt;&lt;TextAlignment&gt;Far&lt;/TextAlignment&gt;&lt;Width&gt;81&lt;/Width&gt;&lt;/Column4&gt;&lt;Column5 ID="ItemDes"&gt;&lt;Caption&gt;ItemDes&lt;/Caption&gt;&lt;DataTypeCode&gt;String&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemDes&lt;/DataMember&gt;&lt;Key&gt;ItemDes&lt;/Key&gt;&lt;Position&gt;5&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;44&lt;/Width&gt;&lt;/Column5&gt;&lt;/Columns&gt;&lt;SortKeys Collection="true" ElementName="SortKey"&gt;&lt;SortKey0 ID="SortKey0"&gt;&lt;ColIndex&gt;2&lt;/ColIndex&gt;&lt;/SortKey0&gt;&lt;/SortKeys&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;/GridEXLayoutData&gt;</value>
+  </data>
+  <metadata name="table160_OrderTitleBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>284, 134</value>
+  </metadata>
+  <data name="gridEX1_DesignTimeLayout.LayoutString" xml:space="preserve">
+    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Key&gt;Table130_MenuGroup&lt;/Key&gt;&lt;Caption&gt;Table130_MenuGroup&lt;/Caption&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="MenuGroupCode"&gt;&lt;Caption&gt;کد&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;MenuGroupCode&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;MenuGroupCode&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Width&gt;46&lt;/Width&gt;&lt;/Column0&gt;&lt;Column1 ID="MenuGroupName"&gt;&lt;Caption&gt;شرح گروه&lt;/Caption&gt;&lt;DataTypeCode&gt;String&lt;/DataTypeCode&gt;&lt;DataMember&gt;MenuGroupName&lt;/DataMember&gt;&lt;Key&gt;MenuGroupName&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;Width&gt;214&lt;/Width&gt;&lt;/Column1&gt;&lt;Column2 ID="PublicData"&gt;&lt;Caption&gt;PublicData&lt;/Caption&gt;&lt;DataTypeCode&gt;Boolean&lt;/DataTypeCode&gt;&lt;ColumnType&gt;CheckBox&lt;/ColumnType&gt;&lt;DataMember&gt;PublicData&lt;/DataMember&gt;&lt;EditType&gt;CheckBox&lt;/EditType&gt;&lt;Key&gt;PublicData&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;37&lt;/Width&gt;&lt;/Column2&gt;&lt;Column3 ID="DepartmentCode"&gt;&lt;Caption&gt;DepartmentCode&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;DepartmentCode&lt;/DataMember&gt;&lt;Key&gt;DepartmentCode&lt;/Key&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;36&lt;/Width&gt;&lt;/Column3&gt;&lt;/Columns&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;/GridEXLayoutData&gt;</value>
+  </data>
+  <data name="mlt_peyk_DesignTimeLayout.LayoutString" xml:space="preserve">
+    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="ColumnId"&gt;&lt;Caption&gt;ColumnId&lt;/Caption&gt;&lt;DataMember&gt;ColumnId&lt;/DataMember&gt;&lt;Key&gt;ColumnId&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;/Column0&gt;&lt;Column1 ID="Column01"&gt;&lt;Caption&gt;کد شخص&lt;/Caption&gt;&lt;DataMember&gt;Column01&lt;/DataMember&gt;&lt;Key&gt;Column01&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;/Column1&gt;&lt;Column2 ID="Column02"&gt;&lt;Caption&gt;نام شخص&lt;/Caption&gt;&lt;DataMember&gt;Column02&lt;/DataMember&gt;&lt;Key&gt;Column02&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;Width&gt;180&lt;/Width&gt;&lt;/Column2&gt;&lt;/Columns&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;RowWithErrorsFormatStyle&gt;&lt;PredefinedStyle&gt;RowWithErrorsFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowWithErrorsFormatStyle&gt;&lt;LinkFormatStyle&gt;&lt;PredefinedStyle&gt;LinkFormatStyle&lt;/PredefinedStyle&gt;&lt;/LinkFormatStyle&gt;&lt;CardCaptionFormatStyle&gt;&lt;PredefinedStyle&gt;CardCaptionFormatStyle&lt;/PredefinedStyle&gt;&lt;/CardCaptionFormatStyle&gt;&lt;GroupByBoxFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxFormatStyle&gt;&lt;GroupByBoxInfoFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxInfoFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxInfoFormatStyle&gt;&lt;GroupRowFormatStyle&gt;&lt;PredefinedStyle&gt;GroupRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupRowFormatStyle&gt;&lt;HeaderFormatStyle&gt;&lt;PredefinedStyle&gt;HeaderFormatStyle&lt;/PredefinedStyle&gt;&lt;/HeaderFormatStyle&gt;&lt;PreviewRowFormatStyle&gt;&lt;PredefinedStyle&gt;PreviewRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/PreviewRowFormatStyle&gt;&lt;RowFormatStyle&gt;&lt;PredefinedStyle&gt;RowFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowFormatStyle&gt;&lt;SelectedFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedFormatStyle&gt;&lt;SelectedInactiveFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedInactiveFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedInactiveFormatStyle&gt;&lt;WatermarkImage /&gt;&lt;VisualStyle&gt;Office2007&lt;/VisualStyle&gt;&lt;AllowEdit&gt;False&lt;/AllowEdit&gt;&lt;ExpandableGroups&gt;False&lt;/ExpandableGroups&gt;&lt;GroupByBoxVisible&gt;False&lt;/GroupByBoxVisible&gt;&lt;HideSelection&gt;Highlight&lt;/HideSelection&gt;&lt;DisplayMember&gt;Column02&lt;/DisplayMember&gt;&lt;ValueMember&gt;ColumnId&lt;/ValueMember&gt;&lt;/GridEXLayoutData&gt;</value>
+  </data>
+  <metadata name="table150_ServicingTypeBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>261, 95</value>
+  </metadata>
+  <data name="multiColumnCombo1_DesignTimeLayout.LayoutString" xml:space="preserve">
+    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="ServicingCode"&gt;&lt;Caption&gt;ServicingCode&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;ServicingCode&lt;/DataMember&gt;&lt;Key&gt;ServicingCode&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;CellStyle&gt;&lt;ForeColor&gt;0, 0, 192&lt;/ForeColor&gt;&lt;Font&gt;Tahoma, 9.75pt&lt;/Font&gt;&lt;/CellStyle&gt;&lt;/Column0&gt;&lt;Column1 ID="ServicingName"&gt;&lt;Caption&gt;ServicingName&lt;/Caption&gt;&lt;DataTypeCode&gt;String&lt;/DataTypeCode&gt;&lt;DataMember&gt;ServicingName&lt;/DataMember&gt;&lt;Key&gt;ServicingName&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;CellStyle&gt;&lt;ForeColor&gt;0, 0, 192&lt;/ForeColor&gt;&lt;Font&gt;Tahoma, 9.75pt&lt;/Font&gt;&lt;/CellStyle&gt;&lt;/Column1&gt;&lt;Column2 ID="ServiceRate"&gt;&lt;Caption&gt;ServiceRate&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;ServiceRate&lt;/DataMember&gt;&lt;Key&gt;ServiceRate&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;Width&gt;40&lt;/Width&gt;&lt;CellStyle&gt;&lt;ForeColor&gt;0, 0, 192&lt;/ForeColor&gt;&lt;Font&gt;Tahoma, 9.75pt&lt;/Font&gt;&lt;/CellStyle&gt;&lt;/Column2&gt;&lt;/Columns&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;RowWithErrorsFormatStyle&gt;&lt;PredefinedStyle&gt;RowWithErrorsFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowWithErrorsFormatStyle&gt;&lt;LinkFormatStyle&gt;&lt;PredefinedStyle&gt;LinkFormatStyle&lt;/PredefinedStyle&gt;&lt;/LinkFormatStyle&gt;&lt;CardCaptionFormatStyle&gt;&lt;PredefinedStyle&gt;CardCaptionFormatStyle&lt;/PredefinedStyle&gt;&lt;/CardCaptionFormatStyle&gt;&lt;GroupByBoxFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxFormatStyle&gt;&lt;GroupByBoxInfoFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxInfoFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxInfoFormatStyle&gt;&lt;GroupRowFormatStyle&gt;&lt;PredefinedStyle&gt;GroupRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupRowFormatStyle&gt;&lt;HeaderFormatStyle&gt;&lt;PredefinedStyle&gt;HeaderFormatStyle&lt;/PredefinedStyle&gt;&lt;/HeaderFormatStyle&gt;&lt;PreviewRowFormatStyle&gt;&lt;PredefinedStyle&gt;PreviewRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/PreviewRowFormatStyle&gt;&lt;RowFormatStyle&gt;&lt;PredefinedStyle&gt;RowFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowFormatStyle&gt;&lt;SelectedFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedFormatStyle&gt;&lt;SelectedInactiveFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedInactiveFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedInactiveFormatStyle&gt;&lt;WatermarkImage /&gt;&lt;AlternatingColors&gt;True&lt;/AlternatingColors&gt;&lt;VisualStyle&gt;Office2007&lt;/VisualStyle&gt;&lt;AllowEdit&gt;False&lt;/AllowEdit&gt;&lt;ColumnAutoResize&gt;True&lt;/ColumnAutoResize&gt;&lt;ColumnHeaders&gt;False&lt;/ColumnHeaders&gt;&lt;ExpandableGroups&gt;False&lt;/ExpandableGroups&gt;&lt;GroupByBoxVisible&gt;False&lt;/GroupByBoxVisible&gt;&lt;HideSelection&gt;Highlight&lt;/HideSelection&gt;&lt;DisplayMember&gt;ServicingName&lt;/DisplayMember&gt;&lt;ValueMember&gt;ServicingCode&lt;/ValueMember&gt;&lt;/GridEXLayoutData&gt;</value>
+  </data>
+  <metadata name="table170_OrderDetailBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>753, 134</value>
+  </metadata>
+  <data name="gridEX3_DesignTimeLayout.LayoutString" xml:space="preserve">
+    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Key&gt;IBindingList&lt;/Key&gt;&lt;Caption&gt;IBindingList&lt;/Caption&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="Id"&gt;&lt;Caption&gt;Id&lt;/Caption&gt;&lt;DataTypeCode&gt;Int64&lt;/DataTypeCode&gt;&lt;DataMember&gt;Id&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;Id&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;53&lt;/Width&gt;&lt;/Column0&gt;&lt;Column1 ID="IdTitle"&gt;&lt;Caption&gt;IdTitle&lt;/Caption&gt;&lt;DataTypeCode&gt;Int32&lt;/DataTypeCode&gt;&lt;DataMember&gt;IdTitle&lt;/DataMember&gt;&lt;Key&gt;IdTitle&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;34&lt;/Width&gt;&lt;/Column1&gt;&lt;Column2 ID="MenuGroupCode"&gt;&lt;Caption&gt;MenuGroupCode&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;MenuGroupCode&lt;/DataMember&gt;&lt;Key&gt;MenuGroupCode&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;51&lt;/Width&gt;&lt;/Column2&gt;&lt;Column3 ID="ItemCode"&gt;&lt;CompareTarget&gt;Text&lt;/CompareTarget&gt;&lt;Caption&gt;کد&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemCode&lt;/DataMember&gt;&lt;DefaultGroupInterval&gt;Text&lt;/DefaultGroupInterval&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;ItemCode&lt;/Key&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;104&lt;/Width&gt;&lt;TotalFormatString&gt;جمع سفارش&lt;/TotalFormatString&gt;&lt;DropDownIndex&gt;0&lt;/DropDownIndex&gt;&lt;/Column3&gt;&lt;Column4 ID="ItemCode"&gt;&lt;CompareTarget&gt;Text&lt;/CompareTarget&gt;&lt;AggregateFunction&gt;Count&lt;/AggregateFunction&gt;&lt;Caption&gt;شرح منو&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemCode&lt;/DataMember&gt;&lt;DefaultGroupInterval&gt;Text&lt;/DefaultGroupInterval&gt;&lt;EditType&gt;MultiColumnCombo&lt;/EditType&gt;&lt;Key&gt;ItemCode&lt;/Key&gt;&lt;Position&gt;4&lt;/Position&gt;&lt;Selectable&gt;False&lt;/Selectable&gt;&lt;Width&gt;109&lt;/Width&gt;&lt;TotalFormatString&gt;جمع سفارش&lt;/TotalFormatString&gt;&lt;DropDownIndex&gt;1&lt;/DropDownIndex&gt;&lt;/Column4&gt;&lt;Column5 ID="ItemQty"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;تعداد&lt;/Caption&gt;&lt;DataTypeCode&gt;Int32&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemQty&lt;/DataMember&gt;&lt;FormatString&gt;n0&lt;/FormatString&gt;&lt;Key&gt;ItemQty&lt;/Key&gt;&lt;Position&gt;5&lt;/Position&gt;&lt;Width&gt;82&lt;/Width&gt;&lt;/Column5&gt;&lt;Column6 ID="ItemUnit"&gt;&lt;Caption&gt;واحد&lt;/Caption&gt;&lt;DataTypeCode&gt;String&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemUnit&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;ItemUnit&lt;/Key&gt;&lt;Position&gt;6&lt;/Position&gt;&lt;Width&gt;94&lt;/Width&gt;&lt;/Column6&gt;&lt;Column7 ID="ItemPrice"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;قيمت واحد&lt;/Caption&gt;&lt;DataTypeCode&gt;Int32&lt;/DataTypeCode&gt;&lt;DataMember&gt;ItemPrice&lt;/DataMember&gt;&lt;FormatString&gt;n0&lt;/FormatString&gt;&lt;Key&gt;ItemPrice&lt;/Key&gt;&lt;Position&gt;7&lt;/Position&gt;&lt;Selectable&gt;False&lt;/Selectable&gt;&lt;Width&gt;117&lt;/Width&gt;&lt;TotalFormatString&gt;n0&lt;/TotalFormatString&gt;&lt;/Column7&gt;&lt;Column8 ID="FiSobsid"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;سوبسید&lt;/Caption&gt;&lt;DataTypeCode&gt;Decimal&lt;/DataTypeCode&gt;&lt;DataMember&gt;FiSobsid&lt;/DataMember&gt;&lt;FormatString&gt;n0&lt;/FormatString&gt;&lt;Key&gt;FiSobsid&lt;/Key&gt;&lt;Position&gt;8&lt;/Position&gt;&lt;Selectable&gt;False&lt;/Selectable&gt;&lt;TotalFormatString&gt;n0&lt;/TotalFormatString&gt;&lt;/Column8&gt;&lt;Column9 ID="OrderDate"&gt;&lt;Caption&gt;Order Date&lt;/Caption&gt;&lt;DataTypeCode&gt;String&lt;/DataTypeCode&gt;&lt;DataMember&gt;OrderDate&lt;/DataMember&gt;&lt;Key&gt;OrderDate&lt;/Key&gt;&lt;Position&gt;9&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;92&lt;/Width&gt;&lt;/Column9&gt;&lt;Column10 ID="TypeEdit"&gt;&lt;Caption&gt;تغییر&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;TypeEdit&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;TypeEdit&lt;/Key&gt;&lt;Position&gt;10&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;/Column10&gt;&lt;Column11 ID="CountEdit"&gt;&lt;Caption&gt;تعداد&lt;/Caption&gt;&lt;DataTypeCode&gt;Int16&lt;/DataTypeCode&gt;&lt;DataMember&gt;CountEdit&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;CountEdit&lt;/Key&gt;&lt;Position&gt;11&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;85&lt;/Width&gt;&lt;/Column11&gt;&lt;Column12 ID="TotalItemPrice"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;قيمت کل&lt;/Caption&gt;&lt;DataTypeCode&gt;Int64&lt;/DataTypeCode&gt;&lt;DataMember&gt;TotalItemPrice&lt;/DataMember&gt;&lt;FormatString&gt;n0&lt;/FormatString&gt;&lt;InputMask&gt;Currency0&lt;/InputMask&gt;&lt;Key&gt;TotalItemPrice&lt;/Key&gt;&lt;Position&gt;12&lt;/Position&gt;&lt;Selectable&gt;False&lt;/Selectable&gt;&lt;Width&gt;96&lt;/Width&gt;&lt;TotalFormatString&gt;n0&lt;/TotalFormatString&gt;&lt;/Column12&gt;&lt;Column13 ID="StatuseSobsid"&gt;&lt;Caption&gt;وضعیت سوبسید&lt;/Caption&gt;&lt;DataTypeCode&gt;Boolean&lt;/DataTypeCode&gt;&lt;ColumnType&gt;CheckBox&lt;/ColumnType&gt;&lt;DataMember&gt;StatuseSobsid&lt;/DataMember&gt;&lt;EditType&gt;CheckBox&lt;/EditType&gt;&lt;Key&gt;StatuseSobsid&lt;/Key&gt;&lt;Position&gt;13&lt;/Position&gt;&lt;Width&gt;113&lt;/Width&gt;&lt;/Column13&gt;&lt;/Columns&gt;&lt;FormatConditions Collection="true" ElementName="Condition"&gt;&lt;Condition0 ID="FormatTypeEdit"&gt;&lt;ColIndex&gt;5&lt;/ColIndex&gt;&lt;FormatStyle&gt;&lt;BackColor&gt;255, 192, 192&lt;/BackColor&gt;&lt;/FormatStyle&gt;&lt;PreviewRowFormatStyle&gt;&lt;BackColor&gt;Red&lt;/BackColor&gt;&lt;/PreviewRowFormatStyle&gt;&lt;Value1&gt;-1&lt;/Value1&gt;&lt;Key&gt;FormatTypeEdit&lt;/Key&gt;&lt;FilterCondition&gt;&lt;ColumnIndex&gt;5&lt;/ColumnIndex&gt;&lt;TypeNameValue1&gt;System.Int32&lt;/TypeNameValue1&gt;&lt;Value1&gt;0&lt;/Value1&gt;&lt;/FilterCondition&gt;&lt;/Condition0&gt;&lt;/FormatConditions&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;DropDowns Collection="true" ElementName="DropDown"&gt;&lt;DropDown0 ID="DropDown1"&gt;&lt;RootTable&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="MenuGroupCode"&gt;&lt;Caption&gt;MenuGroupCode&lt;/Caption&gt;&lt;DataMember&gt;MenuGroupCode&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;MenuGroupCode&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;/Column0&gt;&lt;Column1 ID="MenuGroupName"&gt;&lt;Caption&gt;MenuGroupName&lt;/Caption&gt;&lt;DataMember&gt;MenuGroupName&lt;/DataMember&gt;&lt;Key&gt;MenuGroupName&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;/Column1&gt;&lt;Column2 ID="ItemCode"&gt;&lt;Caption&gt;ItemCode&lt;/Caption&gt;&lt;DataMember&gt;ItemCode&lt;/DataMember&gt;&lt;Key&gt;ItemCode&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;/Column2&gt;&lt;Column3 ID="ItemName"&gt;&lt;Caption&gt;ItemName&lt;/Caption&gt;&lt;DataMember&gt;ItemName&lt;/DataMember&gt;&lt;Key&gt;ItemName&lt;/Key&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;Width&gt;200&lt;/Width&gt;&lt;/Column3&gt;&lt;Column4 ID="ItemCount"&gt;&lt;Caption&gt;ItemCount&lt;/Caption&gt;&lt;DataMember&gt;ItemCount&lt;/DataMember&gt;&lt;Key&gt;ItemCount&lt;/Key&gt;&lt;Position&gt;4&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;/Column4&gt;&lt;Column5 ID="ItemPrice"&gt;&lt;Caption&gt;ItemPrice&lt;/Caption&gt;&lt;DataMember&gt;ItemPrice&lt;/DataMember&gt;&lt;FormatString&gt;c&lt;/FormatString&gt;&lt;Key&gt;ItemPrice&lt;/Key&gt;&lt;Position&gt;5&lt;/Position&gt;&lt;TextAlignment&gt;Far&lt;/TextAlignment&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;/Column5&gt;&lt;/Columns&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;RowWithErrorsFormatStyle&gt;&lt;PredefinedStyle&gt;RowWithErrorsFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowWithErrorsFormatStyle&gt;&lt;LinkFormatStyle&gt;&lt;PredefinedStyle&gt;LinkFormatStyle&lt;/PredefinedStyle&gt;&lt;/LinkFormatStyle&gt;&lt;CardCaptionFormatStyle&gt;&lt;PredefinedStyle&gt;CardCaptionFormatStyle&lt;/PredefinedStyle&gt;&lt;/CardCaptionFormatStyle&gt;&lt;GroupByBoxFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxFormatStyle&gt;&lt;GroupByBoxInfoFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxInfoFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxInfoFormatStyle&gt;&lt;GroupRowFormatStyle&gt;&lt;PredefinedStyle&gt;GroupRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupRowFormatStyle&gt;&lt;HeaderFormatStyle&gt;&lt;PredefinedStyle&gt;HeaderFormatStyle&lt;/PredefinedStyle&gt;&lt;/HeaderFormatStyle&gt;&lt;PreviewRowFormatStyle&gt;&lt;PredefinedStyle&gt;PreviewRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/PreviewRowFormatStyle&gt;&lt;RowFormatStyle&gt;&lt;PredefinedStyle&gt;RowFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowFormatStyle&gt;&lt;SelectedFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedFormatStyle&gt;&lt;SelectedInactiveFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedInactiveFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedInactiveFormatStyle&gt;&lt;WatermarkImage /&gt;&lt;AlternatingColors&gt;True&lt;/AlternatingColors&gt;&lt;Font&gt;Microsoft Sans Serif, 8.25pt&lt;/Font&gt;&lt;VisualStyle&gt;Office2003&lt;/VisualStyle&gt;&lt;AllowEdit&gt;False&lt;/AllowEdit&gt;&lt;ColumnHeaders&gt;False&lt;/ColumnHeaders&gt;&lt;ExpandableGroups&gt;False&lt;/ExpandableGroups&gt;&lt;GroupByBoxVisible&gt;False&lt;/GroupByBoxVisible&gt;&lt;HideSelection&gt;Highlight&lt;/HideSelection&gt;&lt;RowHeaders&gt;True&lt;/RowHeaders&gt;&lt;Key&gt;DropDown1&lt;/Key&gt;&lt;DisplayMember&gt;ItemCode&lt;/DisplayMember&gt;&lt;ValueMember&gt;ItemCode&lt;/ValueMember&gt;&lt;/DropDown0&gt;&lt;DropDown1 ID="DropDown2"&gt;&lt;RootTable&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="ItemCode"&gt;&lt;Caption&gt;ItemCode&lt;/Caption&gt;&lt;DataMember&gt;ItemCode&lt;/DataMember&gt;&lt;Key&gt;ItemCode&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;/Column0&gt;&lt;Column1 ID="ItemName"&gt;&lt;Caption&gt;ItemName&lt;/Caption&gt;&lt;DataMember&gt;ItemName&lt;/DataMember&gt;&lt;Key&gt;ItemName&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;/Column1&gt;&lt;/Columns&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;RowWithErrorsFormatStyle&gt;&lt;PredefinedStyle&gt;RowWithErrorsFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowWithErrorsFormatStyle&gt;&lt;LinkFormatStyle&gt;&lt;PredefinedStyle&gt;LinkFormatStyle&lt;/PredefinedStyle&gt;&lt;/LinkFormatStyle&gt;&lt;CardCaptionFormatStyle&gt;&lt;PredefinedStyle&gt;CardCaptionFormatStyle&lt;/PredefinedStyle&gt;&lt;/CardCaptionFormatStyle&gt;&lt;GroupByBoxFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxFormatStyle&gt;&lt;GroupByBoxInfoFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxInfoFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxInfoFormatStyle&gt;&lt;GroupRowFormatStyle&gt;&lt;PredefinedStyle&gt;GroupRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupRowFormatStyle&gt;&lt;HeaderFormatStyle&gt;&lt;PredefinedStyle&gt;HeaderFormatStyle&lt;/PredefinedStyle&gt;&lt;/HeaderFormatStyle&gt;&lt;PreviewRowFormatStyle&gt;&lt;PredefinedStyle&gt;PreviewRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/PreviewRowFormatStyle&gt;&lt;RowFormatStyle&gt;&lt;PredefinedStyle&gt;RowFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowFormatStyle&gt;&lt;SelectedFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedFormatStyle&gt;&lt;SelectedInactiveFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedInactiveFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedInactiveFormatStyle&gt;&lt;WatermarkImage /&gt;&lt;AlternatingColors&gt;True&lt;/AlternatingColors&gt;&lt;Font&gt;Microsoft Sans Serif, 8.25pt&lt;/Font&gt;&lt;VisualStyle&gt;Office2003&lt;/VisualStyle&gt;&lt;AllowEdit&gt;False&lt;/AllowEdit&gt;&lt;ColumnAutoResize&gt;True&lt;/ColumnAutoResize&gt;&lt;ColumnHeaders&gt;False&lt;/ColumnHeaders&gt;&lt;ExpandableGroups&gt;False&lt;/ExpandableGroups&gt;&lt;GroupByBoxVisible&gt;False&lt;/GroupByBoxVisible&gt;&lt;HideSelection&gt;Highlight&lt;/HideSelection&gt;&lt;Key&gt;DropDown2&lt;/Key&gt;&lt;DisplayMember&gt;ItemName&lt;/DisplayMember&gt;&lt;ValueMember&gt;ItemCode&lt;/ValueMember&gt;&lt;/DropDown1&gt;&lt;/DropDowns&gt;&lt;/GridEXLayoutData&gt;</value>
+  </data>
+  <metadata name="table005_DepartmentConfigBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 212</value>
+  </metadata>
+  <metadata name="dataSet12_RestaurantReports.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>745, 173</value>
+  </metadata>
+  <metadata name="table005_PrinterInfoBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>758, 212</value>
+  </metadata>
+  <metadata name="table005_DepartmentConfigTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>301, 212</value>
+  </metadata>
+  <metadata name="tableAdapterManager1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>580, 212</value>
+  </metadata>
+  <metadata name="contextMenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>252, 251</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnOrderPay.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        gg==
+</value>
+  </data>
+  <data name="table160_OrderTitleBindingNavigatorSaveItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAACL0lEQVQ4T62S3UvTURjHf/9C990EXXRb
+        U2M4F6vBr1xDWTYMK8JefpFmabpMExUr06j5BtkKl05arSbhpCJfwBQpEWUqWZq5oiUONcUmgsHX85z9
+        8riKLqIHnpvD+XzOeV6k/xLPn4VB6WtdQot3EQ/d82hqDOGuYxp1tV9gvxXA9fJJlJaMo7DgLfJyR3D+
+        nB8qLkkEdnUCtTUr+Fssr6zClNqFQ6lPeaq4JHmfLHBBZcU39ervQXBofhm7LC+g0SiwHvQIgfvBHBeU
+        lnxVr0fHT/hjcAExZh8KLk3hgKVZCJwNM1xw0fZBRURshIcnQtgme5GTPYbkJKcQ1N8OckHW2REVi8Sv
+        cJ8/iM0GNxRlAGazQwhqqj9zgXJqQEX/DHf2f8Km+EYcPvIKiYl1QnCjcgod7WCjBI4dfwPr0V7ebWoY
+        1UzfppcjcDdSrC8hy3YhuFI2gTYf2A4Aza4fbO7fUX5tljeVGkY1Z2b41+H9ya0wGiuE4HLhGDyPgPvO
+        VbY4YZjSsqPSkm5D2pmiCJzE4H0eGAxlQmDLG2UwUF0V5i8TROcxOhmD72cwOjkLJfcq9phaOKzb7YJe
+        XyQEtJaOO1j/NgkIPp1/E+8CcwhML+JCsR2xBheDmxCbcA+6+HwhyMwYYnUvcXir0YMtO2Q8buuBr70P
+        Hd396H09iL1mKzT6BsQxeLu2HlptTrTg5Ikevp60YbQkNGcaFXWbGkY106uUBO+MyxKCfw9JWgNsaDpr
+        Rvk1ewAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="bindingNavigatorAddNewItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAABSklEQVQ4T2MYvODuAvb/t+Zx/r86h+v/
+        xRm8/6HCxIPrQI1/HjX+//Ow4f/JyQKkG3B+Oi/cgIM9IqQbcHySIFBz3f8/D6r+72gXJ2zApZk8/89O
+        5ft/EqjxSL/Q/33dIkDN5f//3iv6v75B5v+qGrn/SysV/88vVf4/q0gV08BTQH/+eVgP1FQLxJX//9wr
+        AeK8/3/vZv7/eyf5/9/bcf//3YwA4pD/k3I0MQ041CsMdu7f+6VAjQVAjdlAjalAjQn//92KBmoM+//v
+        RtD/f9f9/nel6WIasLNd4v+WZqn/68DOlf+/pELx/99bMUCN4f+n5mn8n5Cl9b87Q/d/e6r+/+ZEQ8Jh
+        MhvoT5Bz/90I+N+ToUNYAzoA+fPfDX8g9vvfmqxPugHd6bpg/4JwfZwR6Qa0JBn8b4g3/F8Ta/y/MtqE
+        dAPoBBgYACQj2J51/IhpAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <metadata name="table160_OrderTitleBindingNavigator.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>397, 17</value>
+  </metadata>
+  <data name="btnCancel.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAAW9JREFUOE+1kE0ow2Ecx3dV3krt4oJaOSCTvIRkMqSxyITIzCQHDouEdnFwIOVC
+        DrhIDiQl5UTiNG/z2ppafy1S2gX/uDwfY6i1v7Hie3nqeb7fz+/7/FR/Ilwn0G0Exw4fV5GJlXlEZxXC
+        rIet9bAQvB5Ymgn2sLYAvSZEux7RUQFzE4qQt4bCXAYjPaHvnDoCkLpsRGMB2JqCTGLIijDlwqQ9bEMV
+        i9OIytR3EMNWcJ/BWH8A6j8/bOGFxwXNxYEvGbMQ9XnQ1/K78KfY3/VXzkMY0qFGG2H4RoLGQshJQNbG
+        86CNhdrsX9a/uQZTPhQl4rMY4OLofbl3aX7I8uwPC7y/g1YdjyVJuEvT8e1tfwUYteHUxCCfHChDeHmG
+        QQvokjlOU+PbWA0x3pZnILVVI3uvQyHsbiLnqnGmRCF1NYD8pDhpRxOH7HQoAKZGkFKjceszQbpSrumX
+        bO+G80MFwKUTxgfgcO/b8D9IpXoFiiMDHIQm0skAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="bt_Calculater.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        22DhAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <metadata name="uiPanelManager1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>908, 251</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>237</value>
+  </metadata>
+  <data name="mlt_CodeSharePerson_DesignTimeLayout.LayoutString" xml:space="preserve">
+    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="Column01"&gt;&lt;Caption&gt;کد اشتراک&lt;/Caption&gt;&lt;DataMember&gt;Column01&lt;/DataMember&gt;&lt;Key&gt;Column01&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;/Column0&gt;&lt;/Columns&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;RowWithErrorsFormatStyle&gt;&lt;PredefinedStyle&gt;RowWithErrorsFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowWithErrorsFormatStyle&gt;&lt;LinkFormatStyle&gt;&lt;PredefinedStyle&gt;LinkFormatStyle&lt;/PredefinedStyle&gt;&lt;/LinkFormatStyle&gt;&lt;CardCaptionFormatStyle&gt;&lt;PredefinedStyle&gt;CardCaptionFormatStyle&lt;/PredefinedStyle&gt;&lt;/CardCaptionFormatStyle&gt;&lt;GroupByBoxFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxFormatStyle&gt;&lt;GroupByBoxInfoFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxInfoFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxInfoFormatStyle&gt;&lt;GroupRowFormatStyle&gt;&lt;PredefinedStyle&gt;GroupRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupRowFormatStyle&gt;&lt;HeaderFormatStyle&gt;&lt;PredefinedStyle&gt;HeaderFormatStyle&lt;/PredefinedStyle&gt;&lt;/HeaderFormatStyle&gt;&lt;PreviewRowFormatStyle&gt;&lt;PredefinedStyle&gt;PreviewRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/PreviewRowFormatStyle&gt;&lt;RowFormatStyle&gt;&lt;PredefinedStyle&gt;RowFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowFormatStyle&gt;&lt;SelectedFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedFormatStyle&gt;&lt;SelectedInactiveFormatStyle&gt;&lt;PredefinedStyle&gt;SelectedInactiveFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedInactiveFormatStyle&gt;&lt;WatermarkImage /&gt;&lt;VisualStyle&gt;Office2007&lt;/VisualStyle&gt;&lt;AllowEdit&gt;False&lt;/AllowEdit&gt;&lt;ExpandableGroups&gt;False&lt;/ExpandableGroups&gt;&lt;GroupByBoxVisible&gt;False&lt;/GroupByBoxVisible&gt;&lt;HideSelection&gt;Highlight&lt;/HideSelection&gt;&lt;DisplayMember&gt;Column01&lt;/DisplayMember&gt;&lt;ValueMember&gt;ColumnId&lt;/ValueMember&gt;&lt;/GridEXLayoutData&gt;</value>
+  </data>
+  <metadata name="table005_PrinterInfoTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 251</value>
+  </metadata>
+  <metadata name="table130_MenuGroupTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 56</value>
+  </metadata>
+  <metadata name="table140_MenuItemTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>499, 56</value>
+  </metadata>
+  <metadata name="table150_ServicingTypeTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>519, 95</value>
+  </metadata>
+  <metadata name="table160_OrderTitleTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>521, 134</value>
+  </metadata>
+  <metadata name="table170_OrderDetailTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 173</value>
+  </metadata>
+  <metadata name="table240_AshkhasAccountTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 134</value>
+  </metadata>
+  <metadata name="tableAdapterManager.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>226, 17</value>
+  </metadata>
+  <metadata name="table240_AshkhasAccountBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>771, 95</value>
+  </metadata>
+  <metadata name="view110_AllMenuItemBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>732, 56</value>
+  </metadata>
+  <metadata name="view110_AllMenuItemTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 95</value>
+  </metadata>
+  <metadata name="view120_AllOrderInfoBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>257, 173</value>
+  </metadata>
+  <metadata name="view120_AllOrderInfoTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>504, 173</value>
+  </metadata>
+  <metadata name="view120_AllOrderInfo1BindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>407, 251</value>
+  </metadata>
+  <metadata name="view120_AllOrderInfo1TableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>660, 251</value>
+  </metadata>
+</root>

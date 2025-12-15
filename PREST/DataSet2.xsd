@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet2" targetNamespace="http://tempuri.org/DataSet2.xsd" xmlns:mstns="http://tempuri.org/DataSet2.xsd" xmlns="http://tempuri.org/DataSet2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="FunComplexDBConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="FunComplexDBConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.RestaurantSystem.Properties.Settings.GlobalReference.Default.FunComplexDBConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="dt_Report_RestTableAdapter" GeneratorDataComponentClassName="dt_Report_RestTableAdapter" Name="dt_Report_Rest" UserDataComponentName="dt_Report_RestTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FunComplexDBConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT        dbo.Table160_OrderTitle.IdTitle, dbo.Table160_OrderTitle.OrderNo, dbo.Table160_OrderTitle.OrderDate, dbo.Table160_OrderTitle.OrderDateTime, 
+                         PBASE_1.dbo.Table_045_PersonInfo.Column01 AS CodeShare, PBASE_1.dbo.Table_045_PersonInfo.Column06 AS Address, 
+                         PBASE_1.dbo.Table_045_PersonInfo.Column07 AS Tell, PBASE_1.dbo.Table_045_PersonInfo.Column19 AS Mobile, dbo.Table140_MenuItem.ItemName, 
+                         dbo.Table170_OrderDetail.ItemQty, dbo.Table140_MenuItem.ItemCount, dbo.Table170_OrderDetail.ItemPrice, dbo.Table170_OrderDetail.TotalItemPrice, 
+                         dbo.Table170_OrderDetail.Description, dbo.Table160_OrderTitle.SumPriceOrder, dbo.Table160_OrderTitle.Discount1, dbo.Table160_OrderTitle.OrderTax, 
+                         dbo.Table150_ServicingType.ServicingName, dbo.Table160_OrderTitle.FiPeyk, dbo.Table160_OrderTitle.NetSumPrice, dbo.Table160_OrderTitle.NetSumText, 
+                         dbo.Table160_OrderTitle.OrderDes
+FROM            dbo.Table160_OrderTitle INNER JOIN
+                         dbo.Table170_OrderDetail ON dbo.Table160_OrderTitle.IdTitle = dbo.Table170_OrderDetail.IdTitle INNER JOIN
+                         dbo.Table140_MenuItem ON dbo.Table170_OrderDetail.MenuGroupCode = dbo.Table140_MenuItem.MenuGroupCode AND 
+                         dbo.Table170_OrderDetail.ItemCode = dbo.Table140_MenuItem.ItemCode LEFT OUTER JOIN
+                         dbo.Table150_ServicingType ON dbo.Table160_OrderTitle.ServicingCode = dbo.Table150_ServicingType.ServicingCode LEFT OUTER JOIN
+                         PBASE_1.dbo.Table_045_PersonInfo ON dbo.Table160_OrderTitle.IdSharePerson = PBASE_1.dbo.Table_045_PersonInfo.ColumnId</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="IdTitle" DataSetColumn="IdTitle" />
+              <Mapping SourceColumn="OrderNo" DataSetColumn="OrderNo" />
+              <Mapping SourceColumn="OrderDate" DataSetColumn="OrderDate" />
+              <Mapping SourceColumn="OrderDateTime" DataSetColumn="OrderDateTime" />
+              <Mapping SourceColumn="CodeShare" DataSetColumn="CodeShare" />
+              <Mapping SourceColumn="Address" DataSetColumn="Address" />
+              <Mapping SourceColumn="Tell" DataSetColumn="Tell" />
+              <Mapping SourceColumn="Mobile" DataSetColumn="Mobile" />
+              <Mapping SourceColumn="ItemName" DataSetColumn="ItemName" />
+              <Mapping SourceColumn="ItemQty" DataSetColumn="ItemQty" />
+              <Mapping SourceColumn="ItemCount" DataSetColumn="ItemCount" />
+              <Mapping SourceColumn="ItemPrice" DataSetColumn="ItemPrice" />
+              <Mapping SourceColumn="TotalItemPrice" DataSetColumn="TotalItemPrice" />
+              <Mapping SourceColumn="Description" DataSetColumn="Description" />
+              <Mapping SourceColumn="SumPriceOrder" DataSetColumn="SumPriceOrder" />
+              <Mapping SourceColumn="Discount1" DataSetColumn="Discount1" />
+              <Mapping SourceColumn="OrderTax" DataSetColumn="OrderTax" />
+              <Mapping SourceColumn="ServicingName" DataSetColumn="ServicingName" />
+              <Mapping SourceColumn="FiPeyk" DataSetColumn="FiPeyk" />
+              <Mapping SourceColumn="NetSumPrice" DataSetColumn="NetSumPrice" />
+              <Mapping SourceColumn="NetSumText" DataSetColumn="NetSumText" />
+              <Mapping SourceColumn="OrderDes" DataSetColumn="OrderDes" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet2" msprop:Generator_UserDSName="DataSet2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dt_Report_Rest" msprop:Generator_TableClassName="dt_Report_RestDataTable" msprop:Generator_TableVarName="tabledt_Report_Rest" msprop:Generator_TablePropName="dt_Report_Rest" msprop:Generator_RowDeletingName="dt_Report_RestRowDeleting" msprop:Generator_RowChangingName="dt_Report_RestRowChanging" msprop:Generator_RowEvHandlerName="dt_Report_RestRowChangeEventHandler" msprop:Generator_RowDeletedName="dt_Report_RestRowDeleted" msprop:Generator_UserTableName="dt_Report_Rest" msprop:Generator_RowChangedName="dt_Report_RestRowChanged" msprop:Generator_RowEvArgName="dt_Report_RestRowChangeEvent" msprop:Generator_RowClassName="dt_Report_RestRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IdTitle" msdata:ReadOnly="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnIdTitle" msprop:Generator_ColumnPropNameInRow="IdTitle" msprop:Generator_ColumnPropNameInTable="IdTitleColumn" msprop:Generator_UserColumnName="IdTitle" type="xs:string" />
+              <xs:element name="OrderNo" msprop:Generator_ColumnVarNameInTable="columnOrderNo" msprop:Generator_ColumnPropNameInRow="OrderNo" msprop:Generator_ColumnPropNameInTable="OrderNoColumn" msprop:Generator_UserColumnName="OrderNo" type="xs:string" />
+              <xs:element name="OrderDate" msprop:Generator_ColumnVarNameInTable="columnOrderDate" msprop:Generator_ColumnPropNameInRow="OrderDate" msprop:Generator_ColumnPropNameInTable="OrderDateColumn" msprop:Generator_UserColumnName="OrderDate">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrderDateTime" msprop:Generator_ColumnVarNameInTable="columnOrderDateTime" msprop:Generator_ColumnPropNameInRow="OrderDateTime" msprop:Generator_ColumnPropNameInTable="OrderDateTimeColumn" msprop:Generator_UserColumnName="OrderDateTime">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CodeShare" msprop:Generator_ColumnVarNameInTable="columnCodeShare" msprop:Generator_ColumnPropNameInRow="CodeShare" msprop:Generator_ColumnPropNameInTable="CodeShareColumn" msprop:Generator_UserColumnName="CodeShare" type="xs:string" minOccurs="0" />
+              <xs:element name="Address" msprop:Generator_ColumnVarNameInTable="columnAddress" msprop:Generator_ColumnPropNameInRow="Address" msprop:Generator_ColumnPropNameInTable="AddressColumn" msprop:Generator_UserColumnName="Address" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Tell" msprop:Generator_ColumnVarNameInTable="columnTell" msprop:Generator_ColumnPropNameInRow="Tell" msprop:Generator_ColumnPropNameInTable="TellColumn" msprop:Generator_UserColumnName="Tell" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Mobile" msprop:Generator_ColumnVarNameInTable="columnMobile" msprop:Generator_ColumnPropNameInRow="Mobile" msprop:Generator_ColumnPropNameInTable="MobileColumn" msprop:Generator_UserColumnName="Mobile" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ItemName" msprop:Generator_ColumnVarNameInTable="columnItemName" msprop:Generator_ColumnPropNameInRow="ItemName" msprop:Generator_ColumnPropNameInTable="ItemNameColumn" msprop:Generator_UserColumnName="ItemName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ItemQty" msprop:Generator_ColumnVarNameInTable="columnItemQty" msprop:Generator_ColumnPropNameInRow="ItemQty" msprop:Generator_ColumnPropNameInTable="ItemQtyColumn" msprop:Generator_UserColumnName="ItemQty" type="xs:string" />
+              <xs:element name="ItemCount" msprop:Generator_ColumnVarNameInTable="columnItemCount" msprop:Generator_ColumnPropNameInRow="ItemCount" msprop:Generator_ColumnPropNameInTable="ItemCountColumn" msprop:Generator_UserColumnName="ItemCount">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ItemPrice" msprop:Generator_ColumnVarNameInTable="columnItemPrice" msprop:Generator_ColumnPropNameInRow="ItemPrice" msprop:Generator_ColumnPropNameInTable="ItemPriceColumn" msprop:Generator_UserColumnName="ItemPrice" type="xs:string" />
+              <xs:element name="TotalItemPrice" msprop:Generator_ColumnVarNameInTable="columnTotalItemPrice" msprop:Generator_ColumnPropNameInRow="TotalItemPrice" msprop:Generator_ColumnPropNameInTable="TotalItemPriceColumn" msprop:Generator_UserColumnName="TotalItemPrice" type="xs:string" />
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SumPriceOrder" msprop:Generator_ColumnVarNameInTable="columnSumPriceOrder" msprop:Generator_ColumnPropNameInRow="SumPriceOrder" msprop:Generator_ColumnPropNameInTable="SumPriceOrderColumn" msprop:Generator_UserColumnName="SumPriceOrder" type="xs:string" />
+              <xs:element name="Discount1" msprop:Generator_ColumnVarNameInTable="columnDiscount1" msprop:Generator_ColumnPropNameInRow="Discount1" msprop:Generator_ColumnPropNameInTable="Discount1Column" msprop:Generator_UserColumnName="Discount1" type="xs:string" />
+              <xs:element name="OrderTax" msprop:Generator_ColumnVarNameInTable="columnOrderTax" msprop:Generator_ColumnPropNameInRow="OrderTax" msprop:Generator_ColumnPropNameInTable="OrderTaxColumn" msprop:Generator_UserColumnName="OrderTax" type="xs:string" />
+              <xs:element name="ServicingName" msprop:Generator_ColumnVarNameInTable="columnServicingName" msprop:Generator_ColumnPropNameInRow="ServicingName" msprop:Generator_ColumnPropNameInTable="ServicingNameColumn" msprop:Generator_UserColumnName="ServicingName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FiPeyk" msprop:Generator_ColumnVarNameInTable="columnFiPeyk" msprop:Generator_ColumnPropNameInRow="FiPeyk" msprop:Generator_ColumnPropNameInTable="FiPeykColumn" msprop:Generator_UserColumnName="FiPeyk" type="xs:string" minOccurs="0" />
+              <xs:element name="NetSumPrice" msprop:Generator_ColumnVarNameInTable="columnNetSumPrice" msprop:Generator_ColumnPropNameInRow="NetSumPrice" msprop:Generator_ColumnPropNameInTable="NetSumPriceColumn" msprop:Generator_UserColumnName="NetSumPrice" type="xs:string" />
+              <xs:element name="NetSumText" msprop:Generator_ColumnVarNameInTable="columnNetSumText" msprop:Generator_ColumnPropNameInRow="NetSumText" msprop:Generator_ColumnPropNameInTable="NetSumTextColumn" msprop:Generator_UserColumnName="NetSumText" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrderDes" msprop:Generator_ColumnVarNameInTable="columnOrderDes" msprop:Generator_ColumnPropNameInRow="OrderDes" msprop:Generator_ColumnPropNameInTable="OrderDesColumn" msprop:Generator_UserColumnName="OrderDes" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_UserColumnName="Name" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:dt_Report_Rest" />
+      <xs:field xpath="mstns:IdTitle" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>
